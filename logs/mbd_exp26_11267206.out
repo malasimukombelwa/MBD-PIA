@@ -1,0 +1,213 @@
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_pair_k2_seed42 n= 5042 flips= 142 NPU= -0.00238
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_pair_k2_seed43 n= 5042 flips= 110 NPU= -0.006347
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_pair_k2_seed44 n= 5042 flips= 48 NPU= 0.000198
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_pair_k4_seed42 n= 5042 flips= 148 NPU= -0.00238
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_pair_k4_seed43 n= 5042 flips= 77 NPU= -0.00119
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_pair_k4_seed44 n= 5042 flips= 123 NPU= -0.002578
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k1_seed42 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k1_seed43 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k1_seed44 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k2_seed42 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k2_seed43 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k2_seed44 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k4_seed42 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k4_seed43 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_proto_k4_seed44 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_ps_k2_seed42 n= 5042 flips= 101 NPU= -0.001983
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_ps_k2_seed43 n= 5042 flips= 32 NPU= 0.000198
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_ps_k2_seed44 n= 5042 flips= 49 NPU= 0.000198
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_ps_k4_seed42 n= 5042 flips= 84 NPU= -0.000992
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_ps_k4_seed43 n= 5042 flips= 104 NPU= -0.003967
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_ps_k4_seed44 n= 5042 flips= 100 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_residual_k2_seed42 n= 5042 flips= 44 NPU= -0.000793
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_residual_k2_seed43 n= 5042 flips= 53 NPU= -0.000595
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_residual_k2_seed44 n= 5042 flips= 55 NPU= -0.001388
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_residual_k4_seed42 n= 5042 flips= 80 NPU= -0.002777
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_residual_k4_seed43 n= 5042 flips= 48 NPU= 0.000595
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_residual_k4_seed44 n= 5042 flips= 48 NPU= 0.000793
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_rvq_k2_seed42 n= 5042 flips= 84 NPU= 0.00119
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_rvq_k2_seed43 n= 5042 flips= 113 NPU= -0.005157
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_rvq_k2_seed44 n= 5042 flips= 112 NPU= -0.002975
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_rvq_k4_seed42 n= 5042 flips= 131 NPU= -0.002578
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_rvq_k4_seed43 n= 5042 flips= 97 NPU= -0.003372
+CHECKPOINT_PASS Cyber internvl3_2b_malevis_roda_rvq_k4_seed44 n= 5042 flips= 94 NPU= -0.000793
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_pair_k2_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_pair_k2_seed43 n= 1642 flips= 1 NPU= -0.000609
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_pair_k2_seed44 n= 1642 flips= 1 NPU= -0.000609
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_proto_k1_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_proto_k1_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_proto_k1_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_proto_k2_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_proto_k2_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_proto_k2_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_ps_k2_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_ps_k2_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_ps_k2_seed44 n= 1642 flips= 1 NPU= -0.000609
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_residual_k2_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_residual_k2_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_residual_k2_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_rvq_k2_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_rvq_k2_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber internvl3_2b_malimg_roda_rvq_k2_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_pair_k2_seed42 n= 5042 flips= 96 NPU= -0.005752
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_pair_k2_seed43 n= 5042 flips= 72 NPU= -0.004165
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_pair_k2_seed44 n= 5042 flips= 51 NPU= -0.000595
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_pair_k4_seed42 n= 5042 flips= 68 NPU= -0.000198
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_pair_k4_seed43 n= 5042 flips= 57 NPU= 0.000793
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_pair_k4_seed44 n= 5042 flips= 46 NPU= -0.000397
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k1_seed42 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k1_seed43 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k1_seed44 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k2_seed42 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k2_seed43 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k2_seed44 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k4_seed42 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k4_seed43 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_proto_k4_seed44 n= 5042 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_ps_k2_seed42 n= 5042 flips= 92 NPU= -0.005355
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_ps_k2_seed43 n= 5042 flips= 76 NPU= -0.005752
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_ps_k2_seed44 n= 5042 flips= 51 NPU= -0.000397
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_ps_k4_seed42 n= 5042 flips= 61 NPU= 0.001587
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_ps_k4_seed43 n= 5042 flips= 83 NPU= 0.000793
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_ps_k4_seed44 n= 5042 flips= 45 NPU= -0.000198
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_residual_k2_seed42 n= 5042 flips= 43 NPU= -0.002182
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_residual_k2_seed43 n= 5042 flips= 39 NPU= -0.000198
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_residual_k2_seed44 n= 5042 flips= 28 NPU= -0.00119
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_residual_k4_seed42 n= 5042 flips= 41 NPU= -0.000595
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_residual_k4_seed43 n= 5042 flips= 31 NPU= -0.000397
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_residual_k4_seed44 n= 5042 flips= 46 NPU= -0.004363
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_rvq_k2_seed42 n= 5042 flips= 113 NPU= -0.008528
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_rvq_k2_seed43 n= 5042 flips= 83 NPU= -0.004562
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_rvq_k2_seed44 n= 5042 flips= 64 NPU= -0.001388
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_rvq_k4_seed42 n= 5042 flips= 32 NPU= 0.001785
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_rvq_k4_seed43 n= 5042 flips= 72 NPU= -0.000397
+CHECKPOINT_PASS Cyber qwen25vl3b_malevis_roda_rvq_k4_seed44 n= 5042 flips= 50 NPU= -0.000397
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_pair_k2_seed42 n= 1642 flips= 1 NPU= -0.000609
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_pair_k2_seed43 n= 1642 flips= 2 NPU= -0.001218
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_pair_k2_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_proto_k1_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_proto_k1_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_proto_k1_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_proto_k2_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_proto_k2_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_proto_k2_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_ps_k2_seed42 n= 1642 flips= 1 NPU= -0.000609
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_ps_k2_seed43 n= 1642 flips= 2 NPU= -0.001218
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_ps_k2_seed44 n= 1642 flips= 1 NPU= 0.000609
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_residual_k2_seed42 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_residual_k2_seed43 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_residual_k2_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_rvq_k2_seed42 n= 1642 flips= 2 NPU= -0.001218
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_rvq_k2_seed43 n= 1642 flips= 1 NPU= -0.000609
+CHECKPOINT_PASS Cyber qwen25vl3b_malimg_roda_rvq_k2_seed44 n= 1642 flips= 0 NPU= 0.0
+CHECKPOINT_PASS Digit-Five MNIST-M_42_roda_adv n= 9000 flips= 25 NPU= -0.000222
+CHECKPOINT_PASS Digit-Five MNIST-M_42_roda_adv_ps n= 9000 flips= 56 NPU= 0.000444
+CHECKPOINT_PASS Digit-Five MNIST-M_43_roda_adv n= 9000 flips= 18 NPU= -0.000333
+CHECKPOINT_PASS Digit-Five MNIST-M_43_roda_adv_ps n= 9000 flips= 22 NPU= -0.000444
+CHECKPOINT_PASS Digit-Five MNIST-M_44_roda_adv n= 9000 flips= 85 NPU= -0.000667
+CHECKPOINT_PASS Digit-Five MNIST-M_44_roda_adv_ps n= 9000 flips= 30 NPU= -0.000556
+CHECKPOINT_PASS Digit-Five MNIST-M_45_roda_adv n= 9000 flips= 89 NPU= -0.001111
+CHECKPOINT_PASS Digit-Five MNIST-M_45_roda_adv_ps n= 9000 flips= 63 NPU= 0.000333
+CHECKPOINT_PASS Digit-Five MNIST-M_46_roda_adv n= 9000 flips= 102 NPU= -0.000889
+CHECKPOINT_PASS Digit-Five MNIST-M_46_roda_adv_ps n= 9000 flips= 59 NPU= -0.000889
+CHECKPOINT_PASS Digit-Five MNIST_42_roda_adv n= 10000 flips= 3 NPU= -0.0001
+CHECKPOINT_PASS Digit-Five MNIST_42_roda_adv_ps n= 10000 flips= 7 NPU= 0.0001
+CHECKPOINT_PASS Digit-Five MNIST_43_roda_adv n= 10000 flips= 12 NPU= 0.0006
+CHECKPOINT_PASS Digit-Five MNIST_43_roda_adv_ps n= 10000 flips= 14 NPU= -0.0002
+CHECKPOINT_PASS Digit-Five MNIST_44_roda_adv n= 10000 flips= 10 NPU= 0.0002
+CHECKPOINT_PASS Digit-Five MNIST_44_roda_adv_ps n= 10000 flips= 3 NPU= 0.0003
+CHECKPOINT_PASS Digit-Five MNIST_45_roda_adv n= 10000 flips= 8 NPU= 0.0004
+CHECKPOINT_PASS Digit-Five MNIST_45_roda_adv_ps n= 10000 flips= 26 NPU= -0.0001
+CHECKPOINT_PASS Digit-Five MNIST_46_roda_adv n= 10000 flips= 11 NPU= 0.0004
+CHECKPOINT_PASS Digit-Five MNIST_46_roda_adv_ps n= 10000 flips= 9 NPU= 0.0003
+CHECKPOINT_PASS Digit-Five SVHN_42_roda_adv n= 26032 flips= 113 NPU= -0.000691
+CHECKPOINT_PASS Digit-Five SVHN_42_roda_adv_ps n= 26032 flips= 118 NPU= -7.7e-05
+CHECKPOINT_PASS Digit-Five SVHN_43_roda_adv n= 26032 flips= 108 NPU= -0.000615
+CHECKPOINT_PASS Digit-Five SVHN_43_roda_adv_ps n= 26032 flips= 117 NPU= -0.000768
+CHECKPOINT_PASS Digit-Five SVHN_44_roda_adv n= 26032 flips= 76 NPU= 0.000384
+CHECKPOINT_PASS Digit-Five SVHN_44_roda_adv_ps n= 26032 flips= 79 NPU= -0.000307
+CHECKPOINT_PASS Digit-Five SVHN_46_roda_adv n= 26032 flips= 118 NPU= 3.8e-05
+CHECKPOINT_PASS Digit-Five SVHN_46_roda_adv_ps n= 26032 flips= 77 NPU= 0.00023
+CHECKPOINT_PASS Digit-Five SYN_42_roda_adv n= 9553 flips= 42 NPU= 0.000523
+CHECKPOINT_PASS Digit-Five SYN_42_roda_adv_ps n= 9553 flips= 27 NPU= -0.000314
+CHECKPOINT_PASS Digit-Five SYN_43_roda_adv n= 9553 flips= 37 NPU= 0.0
+CHECKPOINT_PASS Digit-Five SYN_43_roda_adv_ps n= 9553 flips= 26 NPU= -0.001047
+CHECKPOINT_PASS Digit-Five SYN_44_roda_adv n= 9553 flips= 43 NPU= -0.000523
+CHECKPOINT_PASS Digit-Five SYN_44_roda_adv_ps n= 9553 flips= 39 NPU= 0.0
+CHECKPOINT_PASS Digit-Five SYN_45_roda_adv n= 9553 flips= 27 NPU= -0.000523
+CHECKPOINT_PASS Digit-Five SYN_45_roda_adv_ps n= 9553 flips= 29 NPU= -0.001256
+CHECKPOINT_PASS Digit-Five SYN_46_roda_adv n= 9553 flips= 16 NPU= -0.000733
+CHECKPOINT_PASS Digit-Five SYN_46_roda_adv_ps n= 9553 flips= 15 NPU= -0.000105
+CHECKPOINT_PASS Digit-Five USPS_43_roda_adv n= 2007 flips= 1 NPU= 0.000498
+CHECKPOINT_PASS Digit-Five USPS_43_roda_adv_ps n= 2007 flips= 3 NPU= 0.0
+CHECKPOINT_PASS Digit-Five USPS_44_roda_adv n= 2007 flips= 2 NPU= 0.000498
+CHECKPOINT_PASS Digit-Five USPS_44_roda_adv_ps n= 2007 flips= 7 NPU= -0.000498
+CHECKPOINT_PASS Digit-Five USPS_45_roda_adv n= 2007 flips= 7 NPU= 0.001495
+CHECKPOINT_PASS Digit-Five USPS_45_roda_adv_ps n= 2007 flips= 4 NPU= -0.000498
+CHECKPOINT_PASS Digit-Five USPS_46_roda_adv n= 2007 flips= 2 NPU= 0.0
+CHECKPOINT_PASS Digit-Five USPS_46_roda_adv_ps n= 2007 flips= 2 NPU= 0.0
+CHECKPOINT_PASS Independent internvl3_2b_malevis_seed42 n= 5042 flips= 751 NPU= 0.033518
+CHECKPOINT_PASS Independent internvl3_2b_malevis_seed43 n= 5042 flips= 773 NPU= 0.02499
+CHECKPOINT_PASS Independent internvl3_2b_malevis_seed44 n= 5042 flips= 622 NPU= 0.005553
+CHECKPOINT_PASS Independent internvl3_2b_malimg_seed42 n= 1642 flips= 14 NPU= 0.004263
+CHECKPOINT_PASS Independent internvl3_2b_malimg_seed43 n= 1642 flips= 8 NPU= -0.000609
+CHECKPOINT_PASS Independent internvl3_2b_malimg_seed44 n= 1642 flips= 21 NPU= 0.005481
+CHECKPOINT_PASS Independent qwen25vl3b_malevis_seed42 n= 5042 flips= 601 NPU= 0.02499
+CHECKPOINT_PASS Independent qwen25vl3b_malevis_seed43 n= 5042 flips= 587 NPU= 0.023602
+CHECKPOINT_PASS Independent qwen25vl3b_malevis_seed44 n= 5042 flips= 623 NPU= 0.022808
+CHECKPOINT_PASS Independent qwen25vl3b_malimg_seed42 n= 1642 flips= 19 NPU= 0.001218
+CHECKPOINT_PASS Independent qwen25vl3b_malimg_seed43 n= 1642 flips= 27 NPU= 0.001218
+CHECKPOINT_PASS Independent qwen25vl3b_malimg_seed44 n= 1642 flips= 25 NPU= 0.004872
+
+===== CHECKPOINT COVERAGE =====
+group        active
+Cyber        False     30
+             True      72
+Digit-Five   True      46
+Independent  True      12
+
+===== THRESHOLD VALIDATION =====
+      group  beta      n  eligible  excluded    TP     TN  FP  FN  mismatches
+      Cyber  0.00 281424    281424         0     0 281424   0   0           0
+      Cyber  0.25 281424    281424         0  1045 280379   0   0           0
+      Cyber  0.50 281424    281424         0  1953 279471   0   0           0
+      Cyber  1.00 281424    281424         0  3530 277894   0   0           0
+      Cyber  2.00 281424    281424         0  6191 275233   0   0           0
+      Cyber  4.00 281424    281424         0 10504 270920   0   0           0
+      Cyber  8.00 281424    281424         0 17090 264334   0   0           0
+ Digit-Five  0.00 509842    509842         0     0 509842   0   0           0
+ Digit-Five  0.25 509842    509841         1   452 509389   0   0           0
+ Digit-Five  0.50 509842    509841         1   907 508934   0   0           0
+ Digit-Five  1.00 509842    509841         1  1787 508054   0   0           0
+ Digit-Five  2.00 509842    509842         0  3543 506299   0   0           0
+ Digit-Five  4.00 509842    509840         2  6969 502871   0   0           0
+ Digit-Five  8.00 509842    509841         1 14196 495645   0   0           0
+Independent  0.00  40104     40104         0     0  40104   0   0           0
+Independent  0.25  40104     40104         0  1689  38415   0   0           0
+Independent  0.50  40104     40104         0  2721  37383   0   0           0
+Independent  1.00  40104     40104         0  4071  36033   0   0           0
+Independent  2.00  40104     40104         0  5482  34622   0   0           0
+Independent  4.00  40104     40104         0  6999  33105   0   0           0
+Independent  8.00  40104     40104         0  9535  30569   0   0           0
+
+===== NATIVE SCALE SUMMARY =====
+                   IR        CR        HR       NFR       NPU
+group                                                        
+Cyber        0.009798  0.001551  0.002771  0.005476 -0.001220
+Digit-Five   0.003211  0.000945  0.001091  0.001176 -0.000146
+Independent  0.071186  0.024699  0.012040  0.034447  0.012659
+
+TOTAL CHECKPOINTS: 160
+TOTAL ELIGIBLE ACTIVE COMPARISONS: 5819584
+TOTAL EXCLUDED ACTIVE COMPARISONS: 6
+TOTAL MISMATCHES: 0
+
+EXP26_EMPIRICAL_VALIDATION_PASS
+ACTIVE SAMPLE-CHECKPOINT RECORDS: 831370
+FIGURE_PASS F15_empirical_margin_flip_boundary
+FIGURE_PASS F16_primary_margin_and_flip_rate
+FIGURE_PASS F17_critical_competitor_analysis
+FIGURE_PASS F18_synthetic_positive_controls
+
+EXP26_PUBLICATION_FIGURES_PASS
+EXP26_COMPLETE_PASS

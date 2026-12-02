@@ -1,0 +1,7 @@
+group,population,n,non_runner_up,rate
+Cyber,Finite thresholds,139666,118986,0.8519324674580786
+Cyber,Observed flips,3530,309,0.08753541076487252
+Digit-Five,Finite thresholds,455008,302378,0.6645553484773894
+Digit-Five,Observed flips,1787,22,0.012311135982092894
+Independent,Finite thresholds,15775,11638,0.7377496038034865
+Independent,Observed flips,4071,1312,0.32227953819700317

@@ -1,0 +1,10 @@
+control,mean_NPU,std_NPU,n_seeds,benchmark
+misleading,-0.2503,0.0015475787540542415,5,Binary controls
+random,-0.03586,0.0028023204670415544,5,Binary controls
+absent,0.0,0.0,5,Binary controls
+informative,0.1365,0.001886796226411314,5,Binary controls
+misleading,-0.3588,0.010808561421391851,5,Multiclass controls
+random,-0.0351,0.012813079255198574,5,Multiclass controls
+uniform,0.0,0.0,5,Multiclass controls
+zero,0.0,0.0,5,Multiclass controls
+informative,0.4991,0.010089598604503522,5,Multiclass controls
