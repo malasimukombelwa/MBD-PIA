@@ -1,0 +1,14 @@
+
+Currently Loaded Modules:
+  1) CCconfig            4) gcc/12.3    (t)   7) libfabric/1.18.0  10) openmpi/4.1.5   (m)  13) StdEnv/2023                  (S)
+  2) gentoo/2023   (S)   5) hwloc/2.9.1       8) pmix/4.2.4        11) flexiblas/3.3.1      14) mii/1.1.2
+  3) gcccore/.12.3 (H)   6) ucx/1.14.1        9) ucc/1.2.0         12) blis/0.9.0           15) python/3.11 -> python/3.11.5 (t)
+
+  Where:
+   H:  Hidden Module
+   S:  Module is Sticky, requires --force to unload or purge
+   m:  MPI implementations / Implémentations MPI
+   t:  Tools for development / Outils de développement
+
+ 
+

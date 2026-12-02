@@ -1,0 +1,33 @@
+{
+  "beta": 1.0,
+  "n": 2000,
+  "semantic_accuracy": 0.4025,
+  "fused_accuracy": 0.0285,
+  "semantic_macro_f1": 0.40213814346175336,
+  "fused_macro_f1": 0.02848075028883606,
+  "delta_macro_f1": -0.3736573931729173,
+  "flips": 925,
+  "corrections": 0,
+  "harms": 748,
+  "neutral_flips": 177,
+  "IR": 0.4625,
+  "CR": 0.0,
+  "HR": 0.374,
+  "NFR": 0.0885,
+  "NPU": -0.374,
+  "IY": -0.8086486486486486,
+  "NPU_ci95_low": -0.3957625,
+  "NPU_ci95_high": -0.353,
+  "oracle_accuracy": 0.4025,
+  "oracle_gain_over_fusion": 0.374,
+  "threshold_eligible": 2000,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "experiment": "misleading_seed44",
+    "seed": 44,
+    "n_samples": 2000,
+    "n_classes": 5,
+    "synthetic": true
+  }
+}

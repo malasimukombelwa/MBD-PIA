@@ -1,0 +1,8 @@
+DATASET=malevis SEED=42
+TEST_CACHE_PASS malevis role=test_final n=5042 dim=1536 contract=/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_test_final_journal_cf8429a97a88d88cbf93/contract.json
+LOCKED_PARTITION_PASS malevis 42 fit= 4885 calibration= 615
+OOD_BASELINE_PASS malevis 42 mahalanobis AUROC= 0.801133 AUPR= 0.278836
+OOD_BASELINE_PASS malevis 42 knn_ood AUROC= 0.71085 AUPR= 0.193654
+OOD_BASELINE_PASS malevis 42 vim AUROC= 0.823687 AUPR= 0.317382
+OOD_PARTITION_COMPLETE malevis 42
+/localscratch/spool/slurmd/job11249501/slurm_script: line 34: 1549190 Bus error               (core dumped) python -u scripts/evaluate_independent_ood.py --dataset "$DATASET" --seed "$SEED"

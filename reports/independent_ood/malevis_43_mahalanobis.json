@@ -1,0 +1,51 @@
+{
+  "experiment": "EXP22",
+  "dataset": "malevis",
+  "encoder": "internvl3_2b",
+  "seed": 43,
+  "method": "mahalanobis",
+  "parameters": {
+    "feature_transform": "L2_normalized",
+    "fit_only": true,
+    "covariance": "LedoitWolf",
+    "shrinkage": 0.0024566376908089042
+  },
+  "unknown_families": [
+    "Agent",
+    "Expiro",
+    "HackKMS",
+    "MultiPlug",
+    "Vilsel"
+  ],
+  "excluded_rare_families": [],
+  "n_fit": 4701,
+  "n_calibration": 592,
+  "n_early_stop_unused": 592,
+  "n_test_known": 4327,
+  "n_test_unknown": 715,
+  "reference_sha256": "eff1063b4edcd1608168631e9f38f01379c2e71c872c9d1ad71a5623638f5e1b",
+  "historical_test_sha256": "c3d37b60913ba7e9c1e2f1f0ca89ebbe4c98483a72ff43e96c1b87c8969979c9",
+  "test_cache_role": "test_final",
+  "test_cache_contract": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_test_final_journal_cf8429a97a88d88cbf93/contract.json",
+  "results": {
+    "validation": {
+      "known_macro_f1": 0.8956567959140739,
+      "auroc": 0.8604657977831014,
+      "aupr": 0.4776380158895327,
+      "fpr95": 0.32755298651252407,
+      "threshold": 2938.569928792119,
+      "known_fpr": 0.057803468208092484,
+      "unknown_tpr": 0.1482889733840304
+    },
+    "test": {
+      "known_macro_f1": 0.8600247674478357,
+      "auroc": 0.8005055263663999,
+      "aupr": 0.29014668567867874,
+      "fpr95": 0.49248902241737924,
+      "threshold": 2938.569928792119,
+      "known_fpr": 0.07742084585162931,
+      "unknown_tpr": 0.15664335664335666
+    }
+  },
+  "selection_on_test": false
+}

@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: SVHN_44_roda_adv
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SVHN/44/roda_adv/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SVHN/44/roda_adv/best.pt
+TARGET: SVHN
+SEED: 44
+METHOD: roda_adv
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SVHN/44/roda_adv/best.pt",
+  "checkpoint_sha256": "3686cf92ff8eb70fcff491596d8a886b894bcc839105da7265a6414397b6c47c",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "SVHN",
+  "seed": 44,
+  "method": "roda_adv",
+  "split": "target_test",
+  "sample_cap": 0,
+  "n_samples": 26032,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.8209511370620775,
+  "semantic_accuracy": 0.8205669944683467,
+  "complementary_includes_gate": true,
+  "selection_sha256": "b0aa99be4ad16ca1b6c89cd27864ce8a71b3f46d3acd7f1a621787225e094293"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_test/SVHN_44_roda_adv
+SAMPLES: 26032
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.8205669944683467
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.822528         0.820567                     0
+ 0.25     25            9      8              8  0.000038        0.822575         0.820913                     0
+ 0.50     36           16     11              9  0.000192        0.822771         0.821182                     0
+ 1.00     76           33     23             20  0.000384        0.823073         0.821835                     0
+ 2.00    154           54     55             45 -0.000038        0.822546         0.822641                     0
+ 4.00    316          107    119             90 -0.000461        0.822218         0.824677                     0
+ 8.00    677          211    275            191 -0.002459        0.820239         0.828672                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 26032,
+  "semantic_accuracy": 0.8205669944683467,
+  "fused_accuracy": 0.8209511370620775,
+  "semantic_macro_f1": 0.8225278412169927,
+  "fused_macro_f1": 0.8230731885133815,
+  "delta_macro_f1": 0.0005453472963887762,
+  "flips": 76,
+  "corrections": 33,
+  "harms": 23,
+  "neutral_flips": 20,
+  "IR": 0.0029194837123540257,
+  "CR": 0.0012676705593116164,
+  "HR": 0.0008835279655808236,
+  "NFR": 0.0007682851874615857,
+  "NPU": 0.00038414259373079285,
+  "IY": 0.13157894736842105,
+  "NPU_ci95_low": -0.00019207129686539643,
+  "NPU_ci95_high": 0.0009603564843269822,
+  "oracle_accuracy": 0.8218346650276583,
+  "oracle_gain_over_fusion": 0.0008835279655808236,
+  "threshold_eligible": 26032,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SVHN/44/roda_adv/best.pt",
+    "checkpoint_sha256": "3686cf92ff8eb70fcff491596d8a886b894bcc839105da7265a6414397b6c47c",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "SVHN",
+    "seed": 44,
+    "method": "roda_adv",
+    "split": "target_test",
+    "sample_cap": 0,
+    "n_samples": 26032,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.8209511370620775,
+    "semantic_accuracy": 0.8205669944683467,
+    "complementary_includes_gate": true,
+    "selection_sha256": "b0aa99be4ad16ca1b6c89cd27864ce8a71b3f46d3acd7f1a621787225e094293"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_test/SVHN_44_roda_adv
+MBD_ANALYSIS_PASS
+MBD_ADV_TEST_TASK_PASS

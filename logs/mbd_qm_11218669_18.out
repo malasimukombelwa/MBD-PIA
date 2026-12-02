@@ -1,0 +1,113 @@
+===== MBD-PIA QWEN MALEVIS =====
+CONFIGURATION: qwen25vl3b_malevis_roda_ps_k4_seed42
+CHECKPOINT: /scratch/malj30/MBD_PIA_2026/checkpoints/qwen_malevis_compatible/roda_ps_k4_seed42/best.pt
+OUTPUT: /scratch/malj30/MBD_PIA_2026/predictions/qwen_malevis_validation/qwen25vl3b_malevis_roda_ps_k4_seed42
+ARCHITECTURE: quantized_residual
+ENCODER: qwen25vl3b
+DATASET: malevis
+METHOD: ps
+SEED: 42
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/malevis_val_b213dcc1ea1987e3b00b
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+HISTORICAL_F1: 0.899048147562501
+REPRODUCED_F1: 0.899048147562501
+F1_REPRODUCTION_ERROR: 0.0
+{
+  "checkpoint": "/scratch/malj30/MBD_PIA_2026/checkpoints/qwen_malevis_compatible/roda_ps_k4_seed42/best.pt",
+  "checkpoint_sha256": "52d562ff7538630467dc44183c402af1e8eb4de6d32ec45bd5756133c2d1c746",
+  "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/malevis_val_b213dcc1ea1987e3b00b",
+  "cache_contract_sha256": "b213dcc1ea1987e3b00bd74cd6607f5c88c6d99e2208cc9ce210b0d9d39539fd",
+  "encoder": "qwen25vl3b",
+  "dataset": "malevis",
+  "method": "ps",
+  "architecture": "quantized_residual",
+  "seed": 42,
+  "split": "validation",
+  "n_samples": 1301,
+  "n_classes": 26,
+  "native_accuracy": 0.9000768639508071,
+  "semantic_accuracy": 0.897770945426595,
+  "native_macro_f1": 0.899048147562501,
+  "semantic_macro_f1": 0.8963385512189379,
+  "historical_macro_f1": 0.899048147562501,
+  "historical_f1_error": 0.0,
+  "max_reconstruction_error": 9.5367431640625e-07,
+  "native_prediction_mismatches": 0,
+  "complementary_includes_gate": true,
+  "residual_active": true,
+  "codes_meaningful": true
+}
+MBD_CYBER_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/qwen_malevis_validation/qwen25vl3b_malevis_roda_ps_k4_seed42
+SAMPLES: 1301
+CLASSES: 26
+SEMANTIC_ACCURACY: 0.897770945426595
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.896339         0.897771                     0
+ 0.25      2            1      0              1  0.000769        0.897294         0.898540                     0
+ 0.50      5            2      1              2  0.000769        0.897396         0.899308                     0
+ 1.00      7            4      1              2  0.002306        0.899048         0.900846                     0
+ 2.00     15            5      5              5  0.000000        0.898177         0.901614                     0
+ 4.00     31            8      9             14 -0.000769        0.898965         0.903920                     0
+ 8.00     74           10     32             32 -0.016910        0.886247         0.905457                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 1301,
+  "semantic_accuracy": 0.897770945426595,
+  "fused_accuracy": 0.9000768639508071,
+  "semantic_macro_f1": 0.8963385512189379,
+  "fused_macro_f1": 0.899048147562501,
+  "delta_macro_f1": 0.0027095963435630477,
+  "flips": 7,
+  "corrections": 4,
+  "harms": 1,
+  "neutral_flips": 2,
+  "IR": 0.005380476556495004,
+  "CR": 0.0030745580322828594,
+  "HR": 0.0007686395080707148,
+  "NFR": 0.0015372790161414297,
+  "NPU": 0.0023059185242121443,
+  "IY": 0.42857142857142855,
+  "NPU_ci95_low": -0.0007686395080707148,
+  "NPU_ci95_high": 0.005380476556495004,
+  "oracle_accuracy": 0.9008455034588778,
+  "oracle_gain_over_fusion": 0.0007686395080707148,
+  "threshold_eligible": 1301,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/scratch/malj30/MBD_PIA_2026/checkpoints/qwen_malevis_compatible/roda_ps_k4_seed42/best.pt",
+    "checkpoint_sha256": "52d562ff7538630467dc44183c402af1e8eb4de6d32ec45bd5756133c2d1c746",
+    "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/malevis_val_b213dcc1ea1987e3b00b",
+    "cache_contract_sha256": "b213dcc1ea1987e3b00bd74cd6607f5c88c6d99e2208cc9ce210b0d9d39539fd",
+    "encoder": "qwen25vl3b",
+    "dataset": "malevis",
+    "method": "ps",
+    "architecture": "quantized_residual",
+    "seed": 42,
+    "split": "validation",
+    "n_samples": 1301,
+    "n_classes": 26,
+    "native_accuracy": 0.9000768639508071,
+    "semantic_accuracy": 0.897770945426595,
+    "native_macro_f1": 0.899048147562501,
+    "semantic_macro_f1": 0.8963385512189379,
+    "historical_macro_f1": 0.899048147562501,
+    "historical_f1_error": 0.0,
+    "max_reconstruction_error": 9.5367431640625e-07,
+    "native_prediction_mismatches": 0,
+    "complementary_includes_gate": true,
+    "residual_active": true,
+    "codes_meaningful": true
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/qwen_malevis_validation/qwen25vl3b_malevis_roda_ps_k4_seed42
+MBD_ANALYSIS_PASS
+MBD_QWEN_MALEVIS_PASS

@@ -1,0 +1,7 @@
+DATASET=malimg SEED=42
+TEST_CACHE_PASS malimg role=test n=1642 dim=1536 contract=/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malimg_test_journal_8bf44cf90eed65d8b020/contract.json
+LOCKED_PARTITION_PASS malimg 42 fit= 3820 calibration= 479
+OOD_BASELINE_PASS malimg 42 mahalanobis AUROC= 0.965223 AUPR= 0.75917
+OOD_BASELINE_PASS malimg 42 knn_ood AUROC= 0.93967 AUPR= 0.674475
+OOD_BASELINE_PASS malimg 42 vim AUROC= 0.930877 AUPR= 0.677101
+OOD_PARTITION_COMPLETE malimg 42

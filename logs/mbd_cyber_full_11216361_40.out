@@ -1,0 +1,111 @@
+===== MBD CYBER FULL =====
+CONFIGURATION: internvl3_2b_malimg_roda_proto_k2_seed43
+ARCHITECTURE: prototype_only
+ENCODER: internvl3_2b
+DATASET: malimg
+METHOD: proto
+SEED: 43
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malimg_val_journal_fa567032e43a949ac716
+BLOCKS: 41
+FEATURE_SHAPE: (1291, 1536)
+HISTORICAL_F1: 0.9479082065439283
+REPRODUCED_F1: 0.9479082065439283
+F1_REPRODUCTION_ERROR: 0.0
+{
+  "checkpoint": "/scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/internvl3_2b/malimg/proto/proto_k2_seed43/best.pt",
+  "checkpoint_sha256": "f34e226db7958483b89ccf5c18a118a56022b3091d639347b6aeef807e82f075",
+  "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malimg_val_journal_fa567032e43a949ac716",
+  "cache_contract_sha256": "fa567032e43a949ac716efb8ddd50a27b625aad6baf4843c65ac2cd824139547",
+  "encoder": "internvl3_2b",
+  "dataset": "malimg",
+  "method": "proto",
+  "architecture": "prototype_only",
+  "seed": 43,
+  "split": "validation",
+  "n_samples": 1291,
+  "n_classes": 24,
+  "native_accuracy": 0.9790859798605732,
+  "semantic_accuracy": 0.9790859798605732,
+  "native_macro_f1": 0.9479082065439283,
+  "semantic_macro_f1": 0.9479082065439283,
+  "historical_macro_f1": 0.9479082065439283,
+  "historical_f1_error": 0.0,
+  "max_reconstruction_error": 0.0,
+  "native_prediction_mismatches": 0,
+  "complementary_includes_gate": true,
+  "residual_active": false,
+  "codes_meaningful": false
+}
+MBD_CYBER_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/cyber_full/internvl3_2b_malimg_roda_proto_k2_seed43
+SAMPLES: 1291
+CLASSES: 24
+SEMANTIC_ACCURACY: 0.9790859798605732
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips  NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.0        0.947908         0.979086                     0
+ 0.25      0            0      0              0  0.0        0.947908         0.979086                     0
+ 0.50      0            0      0              0  0.0        0.947908         0.979086                     0
+ 1.00      0            0      0              0  0.0        0.947908         0.979086                     0
+ 2.00      0            0      0              0  0.0        0.947908         0.979086                     0
+ 4.00      0            0      0              0  0.0        0.947908         0.979086                     0
+ 8.00      0            0      0              0  0.0        0.947908         0.979086                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 1291,
+  "semantic_accuracy": 0.9790859798605732,
+  "fused_accuracy": 0.9790859798605732,
+  "semantic_macro_f1": 0.9479082065439283,
+  "fused_macro_f1": 0.9479082065439283,
+  "delta_macro_f1": 0.0,
+  "flips": 0,
+  "corrections": 0,
+  "harms": 0,
+  "neutral_flips": 0,
+  "IR": 0.0,
+  "CR": 0.0,
+  "HR": 0.0,
+  "NFR": 0.0,
+  "NPU": 0.0,
+  "IY": null,
+  "NPU_ci95_low": 0.0,
+  "NPU_ci95_high": 0.0,
+  "oracle_accuracy": 0.9790859798605732,
+  "oracle_gain_over_fusion": 0.0,
+  "threshold_eligible": 1291,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/internvl3_2b/malimg/proto/proto_k2_seed43/best.pt",
+    "checkpoint_sha256": "f34e226db7958483b89ccf5c18a118a56022b3091d639347b6aeef807e82f075",
+    "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malimg_val_journal_fa567032e43a949ac716",
+    "cache_contract_sha256": "fa567032e43a949ac716efb8ddd50a27b625aad6baf4843c65ac2cd824139547",
+    "encoder": "internvl3_2b",
+    "dataset": "malimg",
+    "method": "proto",
+    "architecture": "prototype_only",
+    "seed": 43,
+    "split": "validation",
+    "n_samples": 1291,
+    "n_classes": 24,
+    "native_accuracy": 0.9790859798605732,
+    "semantic_accuracy": 0.9790859798605732,
+    "native_macro_f1": 0.9479082065439283,
+    "semantic_macro_f1": 0.9479082065439283,
+    "historical_macro_f1": 0.9479082065439283,
+    "historical_f1_error": 0.0,
+    "max_reconstruction_error": 0.0,
+    "native_prediction_mismatches": 0,
+    "complementary_includes_gate": true,
+    "residual_active": false,
+    "codes_meaningful": false
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/cyber_full/internvl3_2b_malimg_roda_proto_k2_seed43
+MBD_ANALYSIS_PASS
+MBD_CYBER_TASK_PASS

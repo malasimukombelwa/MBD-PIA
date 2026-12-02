@@ -1,0 +1,80 @@
+JobID           JobName      State ExitCode    Elapsed     MaxRSS 
+------------ ---------- ---------- -------- ---------- ---------- 
+11248978     MBD_CORRU+  COMPLETED      0:0   00:04:24            
+11248978.ba+      batch  COMPLETED      0:0   00:04:24    635160K 
+11248978.ex+     extern  COMPLETED      0:0   00:04:26            
+11249500_0   MBD_OOD_B+     FAILED    135:0   00:02:58            
+11249500_0.+      batch     FAILED    135:0   00:02:58   1162568K 
+11249500_0.+     extern  COMPLETED      0:0   00:03:02            
+11249500_1   MBD_OOD_B+  COMPLETED      0:0   00:02:48            
+11249500_1.+      batch  COMPLETED      0:0   00:02:48   1030048K 
+11249500_1.+     extern  COMPLETED      0:0   00:02:48            
+11249500_2   MBD_OOD_B+  COMPLETED      0:0   00:02:47            
+11249500_2.+      batch  COMPLETED      0:0   00:02:47   1068644K 
+11249500_2.+     extern  COMPLETED      0:0   00:02:48            
+11249500_3   MBD_OOD_B+  COMPLETED      0:0   00:01:17            
+11249500_3.+      batch  COMPLETED      0:0   00:01:17    999780K 
+11249500_3.+     extern  COMPLETED      0:0   00:01:17            
+11249500_4   MBD_OOD_B+  COMPLETED      0:0   00:01:19            
+11249500_4.+      batch  COMPLETED      0:0   00:01:19   1004632K 
+11249500_4.+     extern  COMPLETED      0:0   00:01:19            
+11249500_5   MBD_OOD_B+  COMPLETED      0:0   00:01:08            
+11249500_5.+      batch  COMPLETED      0:0   00:01:08    936648K 
+11249500_5.+     extern  COMPLETED      0:0   00:01:08            
+11250317_0   MBD_VIM_C+  COMPLETED      0:0   00:02:48            
+11250317_0.+      batch  COMPLETED      0:0   00:02:48   1066240K 
+11250317_0.+     extern  COMPLETED      0:0   00:02:48            
+11250317_1   MBD_VIM_C+  COMPLETED      0:0   00:02:48            
+11250317_1.+      batch  COMPLETED      0:0   00:02:48   1041444K 
+11250317_1.+     extern  COMPLETED      0:0   00:02:48            
+11250317_2   MBD_VIM_C+  COMPLETED      0:0   00:02:48            
+11250317_2.+      batch  COMPLETED      0:0   00:02:48    985024K 
+11250317_2.+     extern  COMPLETED      0:0   00:02:48            
+11250317_3   MBD_VIM_C+  COMPLETED      0:0   00:02:11            
+11250317_3.+      batch  COMPLETED      0:0   00:02:11    995332K 
+11250317_3.+     extern  COMPLETED      0:0   00:02:12            
+11250317_4   MBD_VIM_C+  COMPLETED      0:0   00:03:14            
+11250317_4.+      batch  COMPLETED      0:0   00:03:14   1032760K 
+11250317_4.+     extern  COMPLETED      0:0   00:03:14            
+11250317_5   MBD_VIM_C+  COMPLETED      0:0   00:01:02            
+11250317_5.+      batch  COMPLETED      0:0   00:01:02    923460K 
+11250317_5.+     extern  COMPLETED      0:0   00:01:02            
+11252239_0    MBD_INDEP  COMPLETED      0:0   00:09:34            
+11252239_0.+      batch  COMPLETED      0:0   00:09:34    987464K 
+11252239_0.+     extern  COMPLETED      0:0   00:09:34            
+11252239_1    MBD_INDEP  COMPLETED      0:0   00:09:34            
+11252239_1.+      batch  COMPLETED      0:0   00:09:34    952864K 
+11252239_1.+     extern  COMPLETED      0:0   00:09:34            
+11252239_2    MBD_INDEP  COMPLETED      0:0   00:09:34            
+11252239_2.+      batch  COMPLETED      0:0   00:09:34   1030148K 
+11252239_2.+     extern  COMPLETED      0:0   00:09:34            
+11252239_3    MBD_INDEP  COMPLETED      0:0   00:03:42            
+11252239_3.+      batch  COMPLETED      0:0   00:03:42    960220K 
+11252239_3.+     extern  COMPLETED      0:0   00:03:42            
+11252239_4    MBD_INDEP  COMPLETED      0:0   00:02:51            
+11252239_4.+      batch  COMPLETED      0:0   00:02:51    947644K 
+11252239_4.+     extern  COMPLETED      0:0   00:02:52            
+11252239_5    MBD_INDEP  COMPLETED      0:0   00:00:17            
+11252239_5.+      batch  COMPLETED      0:0   00:00:17    662972K 
+11252239_5.+     extern  COMPLETED      0:0   00:00:17            
+11252239_6    MBD_INDEP  COMPLETED      0:0   00:08:03            
+11252239_6.+      batch  COMPLETED      0:0   00:08:03   1175844K 
+11252239_6.+     extern  COMPLETED      0:0   00:08:04            
+11252239_7    MBD_INDEP  COMPLETED      0:0   00:05:25            
+11252239_7.+      batch  COMPLETED      0:0   00:05:25   1113924K 
+11252239_7.+     extern  COMPLETED      0:0   00:05:26            
+11252239_8    MBD_INDEP  COMPLETED      0:0   00:05:25            
+11252239_8.+      batch  COMPLETED      0:0   00:05:25   1006148K 
+11252239_8.+     extern  COMPLETED      0:0   00:05:26            
+11252239_9    MBD_INDEP  COMPLETED      0:0   00:03:16            
+11252239_9.+      batch  COMPLETED      0:0   00:03:16   1024688K 
+11252239_9.+     extern  COMPLETED      0:0   00:03:16            
+11252239_10   MBD_INDEP  COMPLETED      0:0   00:00:18            
+11252239_10+      batch  COMPLETED      0:0   00:00:18    702212K 
+11252239_10+     extern  COMPLETED      0:0   00:00:18            
+11252239_11   MBD_INDEP  COMPLETED      0:0   00:00:20            
+11252239_11+      batch  COMPLETED      0:0   00:00:20    700420K 
+11252239_11+     extern  COMPLETED      0:0   00:00:20            
+11253293     MBD_INDEP+  COMPLETED      0:0   00:00:45            
+11253293.ba+      batch  COMPLETED      0:0   00:00:45    837964K 
+11253293.ex+     extern  COMPLETED      0:0   00:00:45            

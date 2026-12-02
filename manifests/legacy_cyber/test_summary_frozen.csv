@@ -1,0 +1,17 @@
+encoder,dataset,method,n_fits,macro_f1_mean,macro_f1_sd
+internvl3_2b,malevis,linear_logreg_C1,1,0.8258774138843367,
+internvl3_2b,malevis,mlp,3,0.849004210604801,0.0025644838150966
+internvl3_2b,malevis,nearest_centroid,1,0.513763004930619,
+internvl3_2b,malevis,roda_residual_k4,3,0.8591190333232378,0.001692718340059
+internvl3_2b,malimg,linear_logreg_C1,1,0.9490826103598536,
+internvl3_2b,malimg,mlp,3,0.945004461998466,0.0021031868979418
+internvl3_2b,malimg,nearest_centroid,1,0.7143308514873974,
+internvl3_2b,malimg,roda_proto_k1,3,0.9482544584987276,0.0040624437782808
+qwen25vl3b,malevis,linear_logreg_C1,1,0.818099235158998,
+qwen25vl3b,malevis,mlp,3,0.8440502515641911,0.0003308960319559
+qwen25vl3b,malevis,nearest_centroid,1,0.4866364106315458,
+qwen25vl3b,malevis,roda_proto_k4,3,0.8502870662438469,0.0034996579199991
+qwen25vl3b,malimg,linear_logreg_C1,1,0.9306369033016768,
+qwen25vl3b,malimg,mlp,3,0.932067695064514,0.0057726544820603
+qwen25vl3b,malimg,nearest_centroid,1,0.736155681401992,
+qwen25vl3b,malimg,roda_rvq_k2,3,0.9368894501009148,0.0023224537162178

@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: USPS_45_roda_adv_ps
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/45/roda_adv_ps/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/45/roda_adv_ps/best.pt
+TARGET: USPS
+SEED: 45
+METHOD: roda_adv_ps
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/45/roda_adv_ps/best.pt",
+  "checkpoint_sha256": "8128731f6c7a09faddc500495aa8df552bfcac76b3f093eb9d1a630d775bcb2c",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "USPS",
+  "seed": 45,
+  "method": "roda_adv_ps",
+  "split": "target_test",
+  "sample_cap": 0,
+  "n_samples": 2007,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.909317389138017,
+  "semantic_accuracy": 0.9098156452416543,
+  "complementary_includes_gate": true,
+  "selection_sha256": "951b6cdbe57b44b779759e0734debd45065aad7aa045478a305c1703cbdfd360"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_test/USPS_45_roda_adv_ps
+SAMPLES: 2007
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.9098156452416543
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.905435         0.909816                     0
+ 0.25      0            0      0              0  0.000000        0.905435         0.909816                     0
+ 0.50      0            0      0              0  0.000000        0.905435         0.909816                     0
+ 1.00      4            0      1              3 -0.000498        0.904670         0.909816                     0
+ 2.00      9            3      2              4  0.000498        0.905583         0.911310                     0
+ 4.00     18            4      4             10  0.000000        0.905031         0.911809                     0
+ 8.00     32           10      7             15  0.001495        0.906604         0.914798                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 2007,
+  "semantic_accuracy": 0.9098156452416543,
+  "fused_accuracy": 0.909317389138017,
+  "semantic_macro_f1": 0.9054350423881601,
+  "fused_macro_f1": 0.9046696781508332,
+  "delta_macro_f1": -0.000765364237326871,
+  "flips": 4,
+  "corrections": 0,
+  "harms": 1,
+  "neutral_flips": 3,
+  "IR": 0.001993024414549078,
+  "CR": 0.0,
+  "HR": 0.0004982561036372695,
+  "NFR": 0.0014947683109118087,
+  "NPU": -0.0004982561036372695,
+  "IY": -0.25,
+  "NPU_ci95_low": -0.0014947683109118087,
+  "NPU_ci95_high": 0.0,
+  "oracle_accuracy": 0.9098156452416543,
+  "oracle_gain_over_fusion": 0.0004982561036372695,
+  "threshold_eligible": 2007,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/45/roda_adv_ps/best.pt",
+    "checkpoint_sha256": "8128731f6c7a09faddc500495aa8df552bfcac76b3f093eb9d1a630d775bcb2c",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "USPS",
+    "seed": 45,
+    "method": "roda_adv_ps",
+    "split": "target_test",
+    "sample_cap": 0,
+    "n_samples": 2007,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.909317389138017,
+    "semantic_accuracy": 0.9098156452416543,
+    "complementary_includes_gate": true,
+    "selection_sha256": "951b6cdbe57b44b779759e0734debd45065aad7aa045478a305c1703cbdfd360"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_test/USPS_45_roda_adv_ps
+MBD_ANALYSIS_PASS
+MBD_ADV_TEST_TASK_PASS

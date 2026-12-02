@@ -1,0 +1,20 @@
+ARCHITECTURE: continuous_residual
+ENCODER: internvl3_2b
+DATASET: malevis
+METHOD: residual
+SEED: 42
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_gaussian_noise_0p05_832858c6d9b7f9ae696a
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_residual_k4_seed42__independent_test__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_gaussian_noise_0p05_9f13a899071efcf6e560
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_residual_k4_seed42__validation__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_identity_0_5dd47fdab78818ff9165
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_residual_k4_seed42__validation__identity_0
+TOTAL CONDITIONS: 3
+TOTAL BETA CONFIGURATIONS: 21
+MBD_CORRUPTION_PASS

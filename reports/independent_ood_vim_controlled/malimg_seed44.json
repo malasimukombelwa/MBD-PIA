@@ -1,0 +1,94 @@
+{
+  "experiment": "EXP22D",
+  "method": "vim_controlled",
+  "dataset": "malimg",
+  "encoder": "internvl3_2b",
+  "seed": 44,
+  "classifier": "historical_linear",
+  "normalization": "l2_then_fit_mean_std",
+  "principal_dim": 1000,
+  "alpha": 14.018622013744684,
+  "training": {
+    "val_macro_f1": 0.9631305513658456,
+    "epoch": 21
+  },
+  "validation_reproduced": true,
+  "selection_on_test": false,
+  "reference_sha256": "f655c8797800ada72b5176e970d174d8eb3360db1843b3140dccc43ae0eaef7a",
+  "test_reference_sha256": "efcf2fa0764f690318517704419a050d9b07f55e542d342c53091a767f1d13a3",
+  "test_cache_contract": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malimg_test_journal_8bf44cf90eed65d8b020/contract.json",
+  "unknown_families": [
+    "Allaple.A",
+    "C2LOP.P",
+    "Lolyda.AA2",
+    "Malex.gen!J",
+    "Rbot!gen"
+  ],
+  "excluded_rare_families": [
+    "Autorun.K"
+  ],
+  "validation": {
+    "known_macro_f1": 0.9451389474577356,
+    "detection": {
+      "auroc": 0.9869838880716998,
+      "aupr": 0.9742388351981625,
+      "fpr95": 0.028050490883590462,
+      "threshold": 20.44022919582914,
+      "known_fpr": 0.056100981767180924,
+      "unknown_tpr": 0.9721254355400697
+    },
+    "historical_controls": {
+      "msp": {
+        "auroc": 0.9650028588043845,
+        "aupr": 0.945324359706834,
+        "fpr95": 0.12622720897615708,
+        "threshold": 0.17439192533493042,
+        "known_fpr": 0.05049088359046283,
+        "unknown_tpr": 0.7560975609756098
+      },
+      "energy": {
+        "auroc": 0.9176957547976601,
+        "aupr": 0.9067511477435425,
+        "fpr95": 0.44460028050490885,
+        "threshold": -8.576292991638184,
+        "known_fpr": 0.04207573632538569,
+        "unknown_tpr": 0.662020905923345
+      }
+    },
+    "n_known": 713,
+    "n_unknown": 574,
+    "n_excluded": 4
+  },
+  "test": {
+    "known_macro_f1": 0.9407207430655542,
+    "detection": {
+      "auroc": 0.9910845889445244,
+      "aupr": 0.987565691890118,
+      "fpr95": 0.019672131147540985,
+      "threshold": 20.44022919582914,
+      "known_fpr": 0.06448087431693988,
+      "unknown_tpr": 0.9748953974895398
+    },
+    "historical_controls": {
+      "msp": {
+        "auroc": 0.9625122893659831,
+        "aupr": 0.9436745511557788,
+        "fpr95": 0.12786885245901639,
+        "threshold": 0.17439192533493042,
+        "known_fpr": 0.05901639344262295,
+        "unknown_tpr": 0.7573221757322176
+      },
+      "energy": {
+        "auroc": 0.9114723613111705,
+        "aupr": 0.892090823285554,
+        "fpr95": 0.45792349726775955,
+        "threshold": -8.576292991638184,
+        "known_fpr": 0.046994535519125684,
+        "unknown_tpr": 0.6638772663877266
+      }
+    },
+    "n_known": 915,
+    "n_unknown": 717,
+    "n_excluded": 10
+  }
+}

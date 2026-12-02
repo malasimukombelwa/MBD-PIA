@@ -1,0 +1,33 @@
+{
+  "task_id": 4,
+  "encoder": "internvl3_2b",
+  "dataset": "malimg",
+  "seed": 43,
+  "architectures": [
+    "nearest_prototype",
+    "softtriple",
+    "linear_plus_mlp"
+  ],
+  "selection_on_test": false,
+  "primary_frozen": true,
+  "n_train": 5085,
+  "n_validation": 1291,
+  "n_test": 1642,
+  "n_corruptions": 11,
+  "n_beta_conditions": 91,
+  "softtriple": {
+    "centers_per_class": 2,
+    "gamma": 0.1,
+    "scale": 20.0,
+    "margin": 0.01,
+    "center_regularization": 0.2
+  },
+  "training_parameters": {
+    "hidden": 256,
+    "epochs": 100,
+    "patience": 15,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 0.0001
+  }
+}

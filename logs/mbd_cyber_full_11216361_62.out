@@ -1,0 +1,111 @@
+===== MBD CYBER FULL =====
+CONFIGURATION: qwen25vl3b_malimg_roda_ps_k2_seed44
+ARCHITECTURE: quantized_residual
+ENCODER: qwen25vl3b
+DATASET: malimg
+METHOD: ps
+SEED: 44
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/malimg_val_journal_efd34130ed8efef88b2f
+BLOCKS: 41
+FEATURE_SHAPE: (1291, 2048)
+HISTORICAL_F1: 0.9421334416892191
+REPRODUCED_F1: 0.9421334416892191
+F1_REPRODUCTION_ERROR: 0.0
+{
+  "checkpoint": "/scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/qwen25vl3b/malimg/ps/ps_k2_seed44/best.pt",
+  "checkpoint_sha256": "2016c15e4f44993e254a69e35357c5ad7bd1260fee89b91bff9e220143594759",
+  "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/malimg_val_journal_efd34130ed8efef88b2f",
+  "cache_contract_sha256": "efd34130ed8efef88b2f69b3eac7901f36ccb106bebcff6da3557ef3819d85fa",
+  "encoder": "qwen25vl3b",
+  "dataset": "malimg",
+  "method": "ps",
+  "architecture": "quantized_residual",
+  "seed": 44,
+  "split": "validation",
+  "n_samples": 1291,
+  "n_classes": 24,
+  "native_accuracy": 0.9752130131680867,
+  "semantic_accuracy": 0.9752130131680867,
+  "native_macro_f1": 0.9421334416892191,
+  "semantic_macro_f1": 0.9421334416892191,
+  "historical_macro_f1": 0.9421334416892191,
+  "historical_f1_error": 0.0,
+  "max_reconstruction_error": 9.5367431640625e-07,
+  "native_prediction_mismatches": 0,
+  "complementary_includes_gate": true,
+  "residual_active": true,
+  "codes_meaningful": true
+}
+MBD_CYBER_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/cyber_full/qwen25vl3b_malimg_roda_ps_k2_seed44
+SAMPLES: 1291
+CLASSES: 24
+SEMANTIC_ACCURACY: 0.9752130131680867
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.942133         0.975213                     0
+ 0.25      0            0      0              0  0.000000        0.942133         0.975213                     0
+ 0.50      0            0      0              0  0.000000        0.942133         0.975213                     0
+ 1.00      0            0      0              0  0.000000        0.942133         0.975213                     0
+ 2.00      1            0      1              0 -0.000775        0.940059         0.975213                     0
+ 4.00      3            1      2              0 -0.000775        0.935706         0.975988                     0
+ 8.00      4            1      3              0 -0.001549        0.934649         0.975988                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 1291,
+  "semantic_accuracy": 0.9752130131680867,
+  "fused_accuracy": 0.9752130131680867,
+  "semantic_macro_f1": 0.9421334416892191,
+  "fused_macro_f1": 0.9421334416892191,
+  "delta_macro_f1": 0.0,
+  "flips": 0,
+  "corrections": 0,
+  "harms": 0,
+  "neutral_flips": 0,
+  "IR": 0.0,
+  "CR": 0.0,
+  "HR": 0.0,
+  "NFR": 0.0,
+  "NPU": 0.0,
+  "IY": null,
+  "NPU_ci95_low": 0.0,
+  "NPU_ci95_high": 0.0,
+  "oracle_accuracy": 0.9752130131680867,
+  "oracle_gain_over_fusion": 0.0,
+  "threshold_eligible": 1291,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/qwen25vl3b/malimg/ps/ps_k2_seed44/best.pt",
+    "checkpoint_sha256": "2016c15e4f44993e254a69e35357c5ad7bd1260fee89b91bff9e220143594759",
+    "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/malimg_val_journal_efd34130ed8efef88b2f",
+    "cache_contract_sha256": "efd34130ed8efef88b2f69b3eac7901f36ccb106bebcff6da3557ef3819d85fa",
+    "encoder": "qwen25vl3b",
+    "dataset": "malimg",
+    "method": "ps",
+    "architecture": "quantized_residual",
+    "seed": 44,
+    "split": "validation",
+    "n_samples": 1291,
+    "n_classes": 24,
+    "native_accuracy": 0.9752130131680867,
+    "semantic_accuracy": 0.9752130131680867,
+    "native_macro_f1": 0.9421334416892191,
+    "semantic_macro_f1": 0.9421334416892191,
+    "historical_macro_f1": 0.9421334416892191,
+    "historical_f1_error": 0.0,
+    "max_reconstruction_error": 9.5367431640625e-07,
+    "native_prediction_mismatches": 0,
+    "complementary_includes_gate": true,
+    "residual_active": true,
+    "codes_meaningful": true
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/cyber_full/qwen25vl3b_malimg_roda_ps_k2_seed44
+MBD_ANALYSIS_PASS
+MBD_CYBER_TASK_PASS

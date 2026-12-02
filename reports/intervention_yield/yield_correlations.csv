@@ -1,0 +1,6 @@
+predictor,outcome,n,spearman
+affinity_stability,intervention_yield,720,-0.11714393418014896
+exact_code_tuple_agreement,intervention_yield,543,-0.11132092469934138
+IR,intervention_yield,720,-0.042224580872507224
+f1_degradation,intervention_yield,720,0.08786732609975796
+semantic_agreement,intervention_yield,720,-0.10396618400960818

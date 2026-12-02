@@ -1,0 +1,104 @@
+
+===== DATASET ===== malevis
+ALIGNMENT_PASS internvl3_2b_malevis_seed42
+ALIGNMENT_PASS internvl3_2b_malevis_seed43
+ALIGNMENT_PASS internvl3_2b_malevis_seed44
+ALIGNMENT_PASS qwen25vl3b_malevis_seed42
+ALIGNMENT_PASS qwen25vl3b_malevis_seed43
+ALIGNMENT_PASS qwen25vl3b_malevis_seed44
+BOOTSTRAP_PROGRESS malevis 1000 / 20000
+BOOTSTRAP_PROGRESS malevis 2000 / 20000
+BOOTSTRAP_PROGRESS malevis 3000 / 20000
+BOOTSTRAP_PROGRESS malevis 4000 / 20000
+BOOTSTRAP_PROGRESS malevis 5000 / 20000
+BOOTSTRAP_PROGRESS malevis 6000 / 20000
+BOOTSTRAP_PROGRESS malevis 7000 / 20000
+BOOTSTRAP_PROGRESS malevis 8000 / 20000
+BOOTSTRAP_PROGRESS malevis 9000 / 20000
+BOOTSTRAP_PROGRESS malevis 10000 / 20000
+BOOTSTRAP_PROGRESS malevis 11000 / 20000
+BOOTSTRAP_PROGRESS malevis 12000 / 20000
+BOOTSTRAP_PROGRESS malevis 13000 / 20000
+BOOTSTRAP_PROGRESS malevis 14000 / 20000
+BOOTSTRAP_PROGRESS malevis 15000 / 20000
+BOOTSTRAP_PROGRESS malevis 16000 / 20000
+BOOTSTRAP_PROGRESS malevis 17000 / 20000
+BOOTSTRAP_PROGRESS malevis 18000 / 20000
+BOOTSTRAP_PROGRESS malevis 19000 / 20000
+BOOTSTRAP_PROGRESS malevis 20000 / 20000
+DATASET_BOOTSTRAP_PASS malevis
+
+===== DATASET ===== malimg
+ALIGNMENT_PASS internvl3_2b_malimg_seed42
+ALIGNMENT_PASS internvl3_2b_malimg_seed43
+ALIGNMENT_PASS internvl3_2b_malimg_seed44
+ALIGNMENT_PASS qwen25vl3b_malimg_seed42
+ALIGNMENT_PASS qwen25vl3b_malimg_seed43
+ALIGNMENT_PASS qwen25vl3b_malimg_seed44
+BOOTSTRAP_PROGRESS malimg 1000 / 20000
+BOOTSTRAP_PROGRESS malimg 2000 / 20000
+BOOTSTRAP_PROGRESS malimg 3000 / 20000
+BOOTSTRAP_PROGRESS malimg 4000 / 20000
+BOOTSTRAP_PROGRESS malimg 5000 / 20000
+BOOTSTRAP_PROGRESS malimg 6000 / 20000
+BOOTSTRAP_PROGRESS malimg 7000 / 20000
+BOOTSTRAP_PROGRESS malimg 8000 / 20000
+BOOTSTRAP_PROGRESS malimg 9000 / 20000
+BOOTSTRAP_PROGRESS malimg 10000 / 20000
+BOOTSTRAP_PROGRESS malimg 11000 / 20000
+BOOTSTRAP_PROGRESS malimg 12000 / 20000
+BOOTSTRAP_PROGRESS malimg 13000 / 20000
+BOOTSTRAP_PROGRESS malimg 14000 / 20000
+BOOTSTRAP_PROGRESS malimg 15000 / 20000
+BOOTSTRAP_PROGRESS malimg 16000 / 20000
+BOOTSTRAP_PROGRESS malimg 17000 / 20000
+BOOTSTRAP_PROGRESS malimg 18000 / 20000
+BOOTSTRAP_PROGRESS malimg 19000 / 20000
+BOOTSTRAP_PROGRESS malimg 20000 / 20000
+DATASET_BOOTSTRAP_PASS malimg
+
+===== ADJUSTED NPU RESULTS =====
+     encoder dataset                 phase metric    effect  ci95_low  ci95_high  bootstrap_repetitions  adjusted_ci_low  adjusted_ci_high  family_size    conclusion
+internvl3_2b malevis                 clean    NPU  0.021354  0.015668   0.027106                  20000         0.013222          0.029574         12.0      positive
+internvl3_2b malevis             corrupted    NPU -0.007831 -0.010848  -0.004742                  20000        -0.012227         -0.003283         12.0      negative
+internvl3_2b malevis corrupted_minus_clean    NPU -0.029185 -0.034504  -0.023896                  20000        -0.037018         -0.021462         12.0      negative
+  qwen25vl3b malevis                 clean    NPU  0.023800  0.018445   0.029025                  20000         0.015999          0.031469         12.0      positive
+  qwen25vl3b malevis             corrupted    NPU  0.004429  0.001809   0.007080                  20000         0.000715          0.008236         12.0      positive
+  qwen25vl3b malevis corrupted_minus_clean    NPU -0.019371 -0.024479  -0.014196                  20000        -0.026769         -0.011998         12.0      negative
+internvl3_2b  malimg                 clean    NPU  0.003045  0.000406   0.005887                  20000        -0.000812          0.007308         12.0 includes_zero
+internvl3_2b  malimg             corrupted    NPU  0.012420  0.010372   0.014450                  20000         0.009461          0.015410         12.0      positive
+internvl3_2b  malimg corrupted_minus_clean    NPU  0.009375  0.006478   0.012291                  20000         0.005087          0.013564         12.0      positive
+  qwen25vl3b  malimg                 clean    NPU  0.002436 -0.001827   0.006699                  20000        -0.003857          0.008729         12.0 includes_zero
+  qwen25vl3b  malimg             corrupted    NPU  0.059979  0.056731   0.063227                  20000         0.055340          0.064758         12.0      positive
+  qwen25vl3b  malimg corrupted_minus_clean    NPU  0.057543  0.052928   0.062249                  20000         0.050487          0.064279         12.0      positive
+
+===== NOMINAL RESULTS =====
+     encoder dataset     phase    metric    effect  ci95_low  ci95_high  bootstrap_repetitions  adjusted_ci_low  adjusted_ci_high  family_size
+internvl3_2b malevis     clean        IR  0.141875  0.134470   0.149279                  20000              NaN               NaN          NaN
+internvl3_2b malevis     clean pooled_IY  0.150513  0.111323   0.189664                  20000              NaN               NaN          NaN
+internvl3_2b malevis     clean  delta_f1  0.023195  0.017602   0.028599                   2000              NaN               NaN          NaN
+internvl3_2b malevis corrupted        IR  0.263532  0.259331   0.267751                  20000              NaN               NaN          NaN
+internvl3_2b malevis corrupted pooled_IY -0.029716 -0.041244  -0.017990                  20000              NaN               NaN          NaN
+internvl3_2b malevis corrupted  delta_f1 -0.019678 -0.022690  -0.016533                   2000              NaN               NaN          NaN
+  qwen25vl3b malevis     clean        IR  0.119728  0.112852   0.126868                  20000              NaN               NaN          NaN
+  qwen25vl3b malevis     clean pooled_IY  0.198785  0.155313   0.240710                  20000              NaN               NaN          NaN
+  qwen25vl3b malevis     clean  delta_f1  0.021917  0.017272   0.026646                   2000              NaN               NaN          NaN
+  qwen25vl3b malevis corrupted        IR  0.252792  0.249354   0.256217                  20000              NaN               NaN          NaN
+  qwen25vl3b malevis corrupted pooled_IY  0.017522  0.007188   0.027907                  20000              NaN               NaN          NaN
+  qwen25vl3b malevis corrupted  delta_f1  0.001423 -0.000990   0.003864                   2000              NaN               NaN          NaN
+internvl3_2b  malimg     clean        IR  0.008729  0.005684   0.012180                  20000              NaN               NaN          NaN
+internvl3_2b  malimg     clean pooled_IY  0.348837  0.046512   0.625000                  20000              NaN               NaN          NaN
+internvl3_2b  malimg     clean  delta_f1  0.003881 -0.001954   0.009365                   2000              NaN               NaN          NaN
+internvl3_2b  malimg corrupted        IR  0.089617  0.086628   0.092699                  20000              NaN               NaN          NaN
+internvl3_2b  malimg corrupted pooled_IY  0.138591  0.116734   0.159941                  20000              NaN               NaN          NaN
+internvl3_2b  malimg corrupted  delta_f1  0.004035  0.000701   0.007149                   2000              NaN               NaN          NaN
+  qwen25vl3b  malimg     clean        IR  0.014413  0.009947   0.019082                  20000              NaN               NaN          NaN
+  qwen25vl3b  malimg     clean pooled_IY  0.169014 -0.134146   0.470588                  20000              NaN               NaN          NaN
+  qwen25vl3b  malimg     clean  delta_f1  0.008989 -0.002293   0.020254                   2000              NaN               NaN          NaN
+  qwen25vl3b  malimg corrupted        IR  0.194441  0.190824   0.198059                  20000              NaN               NaN          NaN
+  qwen25vl3b  malimg corrupted pooled_IY  0.308466  0.292859   0.323954                  20000              NaN               NaN          NaN
+  qwen25vl3b  malimg corrupted  delta_f1 -0.018861 -0.024907  -0.012973                   2000              NaN               NaN          NaN
+
+ALIGNED CONDITIONS: 144
+
+INDEPENDENT_ARCHITECTURE_BOOTSTRAP_PASS

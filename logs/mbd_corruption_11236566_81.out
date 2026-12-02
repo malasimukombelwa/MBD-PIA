@@ -1,0 +1,20 @@
+ARCHITECTURE: prototype_only
+ENCODER: qwen25vl3b
+DATASET: malevis
+METHOD: proto
+SEED: 42
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_gaussian_noise_0p05_36b34391b9be43718d87
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_proto_k4_seed42__independent_test__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_gaussian_noise_0p05_843d63ec60906a3912bc
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_proto_k4_seed42__validation__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_identity_0_243612b06d8577333935
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_proto_k4_seed42__validation__identity_0
+TOTAL CONDITIONS: 3
+TOTAL BETA CONFIGURATIONS: 21
+MBD_CORRUPTION_PASS

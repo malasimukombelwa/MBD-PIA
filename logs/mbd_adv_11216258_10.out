@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: MNIST-M_42_roda_adv
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/42/roda_adv/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/42/roda_adv/best.pt
+TARGET: MNIST-M
+SEED: 42
+METHOD: roda_adv
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/42/roda_adv/best.pt",
+  "checkpoint_sha256": "5aeabc50f3de4455de2f4c5cb57af08d0de315a56316f64e081d73403c646613",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "MNIST-M",
+  "seed": 42,
+  "method": "roda_adv",
+  "split": "source_val",
+  "sample_cap": 0,
+  "n_samples": 8230,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.9014580801944106,
+  "semantic_accuracy": 0.9015795868772782,
+  "complementary_includes_gate": true,
+  "selection_sha256": "6a8db20a48b061ddec54af776bd9185a95c6761a60244e7464759e7ffdadb7df"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_full/MNIST-M_42_roda_adv
+SAMPLES: 8230
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.9015795868772782
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.904619         0.901580                     0
+ 0.25      1            0      1              0 -0.000122        0.904492         0.901580                     0
+ 0.50      2            0      1              1 -0.000122        0.904515         0.901580                     0
+ 1.00     14            5      6              3 -0.000122        0.904551         0.902187                     0
+ 2.00     24            8     10              6 -0.000243        0.904391         0.902552                     0
+ 4.00     49           13     21             15 -0.000972        0.903717         0.903159                     0
+ 8.00    115           31     48             36 -0.002066        0.902464         0.905346                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 8230,
+  "semantic_accuracy": 0.9015795868772782,
+  "fused_accuracy": 0.9014580801944106,
+  "semantic_macro_f1": 0.9046194054575052,
+  "fused_macro_f1": 0.904551074531955,
+  "delta_macro_f1": -6.833092555014186e-05,
+  "flips": 14,
+  "corrections": 5,
+  "harms": 6,
+  "neutral_flips": 3,
+  "IR": 0.001701093560145808,
+  "CR": 0.0006075334143377885,
+  "HR": 0.0007290400972053463,
+  "NFR": 0.00036452004860267317,
+  "NPU": -0.00012150668286755772,
+  "IY": -0.07142857142857142,
+  "NPU_ci95_low": -0.0008535844471445928,
+  "NPU_ci95_high": 0.0006075334143377885,
+  "oracle_accuracy": 0.9021871202916161,
+  "oracle_gain_over_fusion": 0.0007290400972053463,
+  "threshold_eligible": 8230,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/42/roda_adv/best.pt",
+    "checkpoint_sha256": "5aeabc50f3de4455de2f4c5cb57af08d0de315a56316f64e081d73403c646613",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "MNIST-M",
+    "seed": 42,
+    "method": "roda_adv",
+    "split": "source_val",
+    "sample_cap": 0,
+    "n_samples": 8230,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.9014580801944106,
+    "semantic_accuracy": 0.9015795868772782,
+    "complementary_includes_gate": true,
+    "selection_sha256": "6a8db20a48b061ddec54af776bd9185a95c6761a60244e7464759e7ffdadb7df"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_full/MNIST-M_42_roda_adv
+MBD_ANALYSIS_PASS
+MBD_ADV_TASK_PASS

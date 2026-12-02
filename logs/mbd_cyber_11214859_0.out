@@ -1,0 +1,41 @@
+===== MBD-PIA CYBER PILOT =====
+CONFIGURATION: internvl_malevis_residual_k4
+CHECKPOINT: /scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/internvl3_2b/malevis/residual/residual_k4_seed42/best.pt
+ARCHITECTURE: continuous_residual
+ENCODER: internvl3_2b
+DATASET: malevis
+METHOD: residual
+SEED: 42
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_val_journal_79e4ab0af67cd831340a
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+HISTORICAL_F1: 0.9163918278271795
+REPRODUCED_F1: 0.9163918278271795
+F1_REPRODUCTION_ERROR: 0.0
+{
+  "checkpoint": "/scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/internvl3_2b/malevis/residual/residual_k4_seed42/best.pt",
+  "checkpoint_sha256": "a9572b2b1b6011916081641ba934f7e85507134655329dacc35214b78f001722",
+  "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_val_journal_79e4ab0af67cd831340a",
+  "cache_contract_sha256": "79e4ab0af67cd831340ac671073bde82f96ad246924cba5441a52d303b492a66",
+  "encoder": "internvl3_2b",
+  "dataset": "malevis",
+  "method": "residual",
+  "architecture": "continuous_residual",
+  "seed": 42,
+  "split": "validation",
+  "n_samples": 1301,
+  "n_classes": 26,
+  "native_accuracy": 0.9131437355880092,
+  "semantic_accuracy": 0.9116064565718678,
+  "native_macro_f1": 0.9163918278271795,
+  "semantic_macro_f1": 0.914892806624601,
+  "historical_macro_f1": 0.9163918278271795,
+  "historical_f1_error": 0.0,
+  "max_reconstruction_error": 0.0,
+  "native_prediction_mismatches": 0,
+  "complementary_includes_gate": true,
+  "residual_active": true,
+  "codes_meaningful": false
+}
+MBD_CYBER_EXTRACTION_PASS
+python: can't open file '/home/malj30/workspace/MBD-PIA/scripts/analyze_components.py': [Errno 2] No such file or directory

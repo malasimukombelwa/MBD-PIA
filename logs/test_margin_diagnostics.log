@@ -1,0 +1,170 @@
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_pair_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_pair_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_pair_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_pair_k4_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_pair_k4_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_pair_k4_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k1_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k1_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k1_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k4_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k4_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_proto_k4_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_ps_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_ps_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_ps_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_ps_k4_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_ps_k4_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_ps_k4_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_residual_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_residual_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_residual_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_residual_k4_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_residual_k4_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_residual_k4_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_rvq_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_rvq_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_rvq_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_rvq_k4_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_rvq_k4_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malevis_roda_rvq_k4_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_pair_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_pair_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_pair_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_proto_k1_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_proto_k1_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_proto_k1_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_proto_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_proto_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_proto_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_ps_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_ps_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_ps_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_residual_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_residual_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_residual_k2_seed44
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_rvq_k2_seed42
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_rvq_k2_seed43
+MARGIN_TEST_PASS Cyber internvl3_2b_malimg_roda_rvq_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_pair_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_pair_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_pair_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_pair_k4_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_pair_k4_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_pair_k4_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k1_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k1_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k1_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k4_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k4_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_proto_k4_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_ps_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_ps_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_ps_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_ps_k4_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_ps_k4_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_ps_k4_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_residual_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_residual_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_residual_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_residual_k4_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_residual_k4_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_residual_k4_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_rvq_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_rvq_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_rvq_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_rvq_k4_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_rvq_k4_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malevis_roda_rvq_k4_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_pair_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_pair_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_pair_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_proto_k1_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_proto_k1_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_proto_k1_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_proto_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_proto_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_proto_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_ps_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_ps_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_ps_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_residual_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_residual_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_residual_k2_seed44
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_rvq_k2_seed42
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_rvq_k2_seed43
+MARGIN_TEST_PASS Cyber qwen25vl3b_malimg_roda_rvq_k2_seed44
+MARGIN_TEST_PASS Digit-Five MNIST-M_42_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST-M_42_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST-M_43_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST-M_43_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST-M_44_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST-M_44_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST-M_45_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST-M_45_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST-M_46_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST-M_46_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST_42_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST_42_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST_43_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST_43_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST_44_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST_44_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST_45_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST_45_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five MNIST_46_roda_adv
+MARGIN_TEST_PASS Digit-Five MNIST_46_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SVHN_42_roda_adv
+MARGIN_TEST_PASS Digit-Five SVHN_42_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SVHN_43_roda_adv
+MARGIN_TEST_PASS Digit-Five SVHN_43_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SVHN_44_roda_adv
+MARGIN_TEST_PASS Digit-Five SVHN_44_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SVHN_46_roda_adv
+MARGIN_TEST_PASS Digit-Five SVHN_46_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SYN_42_roda_adv
+MARGIN_TEST_PASS Digit-Five SYN_42_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SYN_43_roda_adv
+MARGIN_TEST_PASS Digit-Five SYN_43_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SYN_44_roda_adv
+MARGIN_TEST_PASS Digit-Five SYN_44_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SYN_45_roda_adv
+MARGIN_TEST_PASS Digit-Five SYN_45_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five SYN_46_roda_adv
+MARGIN_TEST_PASS Digit-Five SYN_46_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five USPS_43_roda_adv
+MARGIN_TEST_PASS Digit-Five USPS_43_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five USPS_44_roda_adv
+MARGIN_TEST_PASS Digit-Five USPS_44_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five USPS_45_roda_adv
+MARGIN_TEST_PASS Digit-Five USPS_45_roda_adv_ps
+MARGIN_TEST_PASS Digit-Five USPS_46_roda_adv
+MARGIN_TEST_PASS Digit-Five USPS_46_roda_adv_ps
+
+===== TEST MARGIN SUMMARY =====
+                                                        median_semantic_margin  finite_threshold_rate  directional_lock_rate  median_finite_threshold  threshold_below_one_rate  threshold_below_eight_rate  non_runner_up_given_finite  non_runner_up_given_flip        IR       NPU  median_margin_correction  median_margin_harm  median_margin_neutral  median_margin_no_flip
+benchmark  encoder      dataset    architecture                                                                                                                                                                                                                                                                                                                                  
+Cyber      internvl3_2b malevis    continuous_residual                4.722700               0.279651               0.720349                56.195518                  0.010842                    0.038212                    0.892231                  0.072818  0.010842 -0.000694                  0.061580            0.082888               0.063069               4.762001
+                                   quantized_residual                 4.662707               0.588578               0.411422                38.514060                  0.019271                    0.092093                    0.856221                  0.103011  0.019271 -0.001939                  0.103666            0.137050               0.126254               4.733721
+                        malimg     continuous_residual                7.697790               0.093991               0.906009               645.866162                  0.000000                    0.001827                    0.844720                       NaN  0.000000  0.000000                       NaN                 NaN                    NaN               7.697790
+                                   quantized_residual                 7.327010               0.348626               0.651374               241.687119                  0.000203                    0.001692                    0.823133                  0.000000  0.000203 -0.000203                       NaN            0.011973                    NaN               7.327553
+           qwen25vl3b   malevis    continuous_residual                4.577006               0.323582               0.676418                92.305165                  0.007537                    0.032494                    0.898943                  0.039222  0.007537 -0.001488                  0.052101            0.065733               0.053202               4.615070
+                                   quantized_residual                 4.582599               0.622152               0.377848                44.208941                  0.013354                    0.071896                    0.853232                  0.052045  0.013354 -0.001840                  0.090150            0.082380               0.078189               4.648439
+                        malimg     continuous_residual                7.180531               0.182095               0.817905               614.929500                  0.000000                    0.000812                    0.845858                       NaN  0.000000  0.000000                       NaN                 NaN                    NaN               7.180531
+                                   quantized_residual                 6.803838               0.339965               0.660035               229.071031                  0.000677                    0.002030                    0.710154                  0.000000  0.000677 -0.000541                  0.029908            0.022419                    NaN               6.805939
+Digit-Five              digit_five digit_residual                     2.351351               0.881729               0.118271                92.614408                  0.003211                    0.025062                    0.654316                  0.007514  0.003211 -0.000146                  0.013561            0.014100               0.015024               2.358542
+
+===== THRESHOLD VERIFICATION =====
+Checkpoints: 148
+Active checkpoints: 118
+Eligible: 901726
+Excluded: 0
+Mismatches: 0
+
+TEST_MARGIN_DIAGNOSTICS_PASS

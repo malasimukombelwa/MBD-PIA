@@ -1,0 +1,87 @@
+TASK_INTEGRITY_PASS internvl3_2b_malevis_seed42
+TASK_INTEGRITY_PASS internvl3_2b_malevis_seed43
+TASK_INTEGRITY_PASS internvl3_2b_malevis_seed44
+TASK_INTEGRITY_PASS internvl3_2b_malimg_seed42
+TASK_INTEGRITY_PASS internvl3_2b_malimg_seed43
+TASK_INTEGRITY_PASS internvl3_2b_malimg_seed44
+TASK_INTEGRITY_PASS qwen25vl3b_malevis_seed42
+TASK_INTEGRITY_PASS qwen25vl3b_malevis_seed43
+TASK_INTEGRITY_PASS qwen25vl3b_malevis_seed44
+TASK_INTEGRITY_PASS qwen25vl3b_malimg_seed42
+TASK_INTEGRITY_PASS qwen25vl3b_malimg_seed43
+TASK_INTEGRITY_PASS qwen25vl3b_malimg_seed44
+
+===== CLEAN CLASSIFICATION =====
+     encoder dataset            method split  accuracy_mean  accuracy_std  macro_f1_mean  macro_f1_std  balanced_accuracy_mean  balanced_accuracy_std
+internvl3_2b malevis   linear_plus_mlp  test       0.792675      0.003938       0.843683      0.003377                0.894555               0.003821
+internvl3_2b malevis    linear_primary  test       0.771321      0.010397       0.820488      0.008549                0.874104               0.005526
+internvl3_2b malevis nearest_prototype  test       0.474812      0.000000       0.509768      0.000000                0.602127               0.000000
+internvl3_2b malevis        softtriple  test       0.802988      0.003113       0.849622      0.002998                0.900863               0.000988
+internvl3_2b  malimg   linear_plus_mlp  test       0.977263      0.000703       0.945146      0.002000                0.942193               0.001802
+internvl3_2b  malimg    linear_primary  test       0.974218      0.003065       0.941265      0.004790                0.938219               0.005234
+internvl3_2b  malimg nearest_prototype  test       0.750305      0.000000       0.711094      0.000000                0.812578               0.000000
+internvl3_2b  malimg        softtriple  test       0.977467      0.000609       0.946111      0.001574                0.944777               0.001621
+  qwen25vl3b malevis   linear_plus_mlp  test       0.787584      0.002253       0.840251      0.001075                0.891747               0.003311
+  qwen25vl3b malevis    linear_primary  test       0.763784      0.002209       0.818334      0.001659                0.875933               0.002262
+  qwen25vl3b malevis nearest_prototype  test       0.478382      0.000000       0.488083      0.000000                0.577982               0.000000
+  qwen25vl3b malevis        softtriple  test       0.791948      0.001301       0.844334      0.001744                0.898241               0.002102
+  qwen25vl3b  malimg   linear_plus_mlp  test       0.971782      0.000703       0.940169      0.002396                0.935428               0.001814
+  qwen25vl3b  malimg    linear_primary  test       0.969346      0.001406       0.931180      0.005048                0.929737               0.003649
+  qwen25vl3b  malimg nearest_prototype  test       0.786236      0.000000       0.739080      0.000000                0.843662               0.000000
+  qwen25vl3b  malimg        softtriple  test       0.971579      0.002878       0.938627      0.005228                0.934841               0.007146
+
+===== NATIVE INTERVENTION SUMMARY =====
+     encoder dataset          split       IR       CR       HR      NFR       NPU        IY  delta_f1
+internvl3_2b malevis           test 0.141875 0.044890 0.023536 0.073450  0.021354  0.144350  0.023195
+internvl3_2b malevis test_corrupted 0.263532 0.058310 0.066141 0.139080 -0.007831  0.011361 -0.019678
+internvl3_2b malevis            val 0.078657 0.034333 0.016398 0.027927  0.017935  0.230576  0.018492
+internvl3_2b  malimg           test 0.008729 0.005481 0.002436 0.000812  0.003045  0.267857  0.003881
+internvl3_2b  malimg test_corrupted 0.089617 0.021482 0.009061 0.059074  0.012420  0.175408  0.004035
+internvl3_2b  malimg            val 0.003873 0.001549 0.001807 0.000516 -0.000258 -0.011905 -0.001203
+  qwen25vl3b malevis           test 0.119728 0.041320 0.017520 0.060889  0.023800  0.198989  0.021917
+  qwen25vl3b malevis test_corrupted 0.252792 0.052577 0.048147 0.152068  0.004429  0.064051  0.001423
+  qwen25vl3b malevis            val 0.070202 0.032027 0.011273 0.026902  0.020753  0.294799  0.019347
+  qwen25vl3b  malimg           test 0.014413 0.007105 0.004669 0.002639  0.002436  0.166446  0.008989
+  qwen25vl3b  malimg test_corrupted 0.194441 0.089451 0.029473 0.075518  0.059979  0.167386 -0.018861
+  qwen25vl3b  malimg            val 0.010844 0.006971 0.003098 0.000775  0.003873  0.311111  0.006321
+
+===== UTILITY TRANSFER =====
+     encoder dataset  seed   NPU_val  NPU_test  delta_NPU  sign_reversal
+internvl3_2b malevis    42  0.021522  0.033518   0.011997          False
+internvl3_2b malevis    43  0.016141  0.024990   0.008849          False
+internvl3_2b malevis    44  0.016141  0.005553  -0.010588          False
+internvl3_2b  malimg    42  0.000775  0.004263   0.003489          False
+internvl3_2b  malimg    43  0.000000 -0.000609  -0.000609          False
+internvl3_2b  malimg    44 -0.001549  0.005481   0.007030           True
+  qwen25vl3b malevis    42  0.017679  0.024990   0.007311          False
+  qwen25vl3b malevis    43  0.019216  0.023602   0.004386          False
+  qwen25vl3b malevis    44  0.025365  0.022808  -0.002557          False
+  qwen25vl3b  malimg    42  0.003098  0.001218  -0.001880          False
+  qwen25vl3b  malimg    43  0.007746  0.001218  -0.006528          False
+  qwen25vl3b  malimg    44  0.000775  0.004872   0.004098          False
+
+===== POOLED INTERVENTION YIELD =====
+     encoder dataset          split  flips  corrections  harms  pooled_IY
+internvl3_2b malevis           test   2146          679    356   0.150513
+internvl3_2b malevis test_corrupted  43848         9702  11005  -0.029716
+internvl3_2b malevis            val    307          134     64   0.228013
+internvl3_2b  malimg           test     43           27     12   0.348837
+internvl3_2b  malimg test_corrupted   4856         1164    491   0.138591
+internvl3_2b  malimg            val     15            6      7  -0.066667
+  qwen25vl3b malevis           test   1811          625    265   0.198785
+  qwen25vl3b malevis test_corrupted  42061         8748   8011   0.017522
+  qwen25vl3b malevis            val    274          125     44   0.295620
+  qwen25vl3b  malimg           test     71           35     23   0.169014
+  qwen25vl3b  malimg test_corrupted  10536         4847   1597   0.308466
+  qwen25vl3b  malimg            val     42           27     12   0.357143
+
+===== FINAL COUNTS =====
+Tasks: 12
+Classification evaluations: 96
+MBD-PIA conditions: 1092
+Native fusion conditions: 156
+Corrupted conditions: 132
+Eligible threshold checks: 3477600
+Threshold mismatches: 0
+
+INDEPENDENT_ARCHITECTURE_CONSOLIDATION_PASS

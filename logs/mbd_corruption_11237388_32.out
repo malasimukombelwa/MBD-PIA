@@ -1,0 +1,100 @@
+ARCHITECTURE: quantized_residual
+ENCODER: internvl3_2b
+DATASET: malevis
+METHOD: rvq
+SEED: 44
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_contrast_0p75_09aacf591678760a536d
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__contrast_0p75
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_contrast_1p25_b3a2e8f8a0d5057b08b1
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__contrast_1p25
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_gaussian_blur_0p5_b514842723dba78f8c61
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__gaussian_blur_0p5
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_gaussian_blur_1_2c3856c7fd50088bc7ed
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__gaussian_blur_1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_gaussian_blur_2_203a65ca6876fae2623d
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__gaussian_blur_2
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_gaussian_noise_0p02_84725ac81c2f3c5a9842
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__gaussian_noise_0p02
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_gaussian_noise_0p05_832858c6d9b7f9ae696a
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_gaussian_noise_0p1_383bbc76feaa609b359c
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__gaussian_noise_0p1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_jpeg_50_abdf6f9fed39a5364b1e
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__jpeg_50
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_jpeg_70_a5d96d2a47c38befb4b6
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__jpeg_70
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_test_final_jpeg_90_0d11a762854025efab94
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__independent_test__jpeg_90
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_contrast_0p75_a15f77ef2b0621070a1c
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__contrast_0p75
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_contrast_1p25_d5f4d671c1ba386218ce
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__contrast_1p25
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_gaussian_blur_0p5_f222572dbe5fc082ee87
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__gaussian_blur_0p5
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_gaussian_blur_1_44b2e01b9fc0f484c86c
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__gaussian_blur_1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_gaussian_blur_2_3ec19632f0e661c3d23a
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__gaussian_blur_2
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_gaussian_noise_0p02_b1a9580bb639a5bb747c
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__gaussian_noise_0p02
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_gaussian_noise_0p05_9f13a899071efcf6e560
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_gaussian_noise_0p1_5e06e24cdb11f5b0d897
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__gaussian_noise_0p1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_identity_0_5dd47fdab78818ff9165
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__identity_0
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_jpeg_50_e857c394f99b489c783e
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__jpeg_50
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_jpeg_70_84f5f3a6e88d6f78451f
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__jpeg_70
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malevis_val_jpeg_90_9101ea40b6a3828d9b6b
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+CONDITION_PASS internvl3_2b_malevis_roda_rvq_k4_seed44__validation__jpeg_90
+TOTAL CONDITIONS: 23
+TOTAL BETA CONFIGURATIONS: 161
+MBD_CORRUPTION_PASS

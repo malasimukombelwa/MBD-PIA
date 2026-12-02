@@ -1,0 +1,39 @@
+CHECKPOINTS: 46
+DOMAINS: ['MNIST', 'MNIST-M', 'SVHN', 'SYN', 'USPS']
+DOMAIN_PASS MNIST seeds= [42, 43, 44, 45, 46] n= 10000
+DOMAIN_PASS MNIST-M seeds= [42, 43, 44, 45, 46] n= 9000
+DOMAIN_PASS SVHN seeds= [42, 43, 44, 46] n= 26032
+DOMAIN_PASS SYN seeds= [42, 43, 44, 45, 46] n= 9553
+DOMAIN_PASS USPS seeds= [43, 44, 45, 46] n= 2007
+
+===== digit_multiseed_shared_bootstrap.csv =====
+ target      method  n_seeds  n_images  delta_f1  delta_f1_ci_low  delta_f1_ci_high       NPU  NPU_ci_low  NPU_ci_high
+  MNIST    roda_adv        5     10000  0.000296         0.000056          0.000539  0.000300    0.000060     0.000540
+  MNIST roda_adv_ps        5     10000  0.000075        -0.000202          0.000344  0.000080   -0.000180     0.000340
+MNIST-M    roda_adv        5      9000 -0.000379        -0.000896          0.000125 -0.000644   -0.001178    -0.000133
+MNIST-M roda_adv_ps        5      9000  0.000014        -0.000493          0.000514 -0.000222   -0.000711     0.000267
+   SVHN    roda_adv        4     26032 -0.000248        -0.000572          0.000076 -0.000221   -0.000528     0.000096
+   SVHN roda_adv_ps        4     26032 -0.000337        -0.000678          0.000004 -0.000230   -0.000538     0.000077
+    SYN    roda_adv        5      9553 -0.000267        -0.000742          0.000218 -0.000251   -0.000712     0.000230
+    SYN roda_adv_ps        5      9553 -0.000518        -0.000977         -0.000063 -0.000544   -0.001005    -0.000105
+   USPS    roda_adv        4      2007  0.000741        -0.000055          0.001570  0.000623   -0.000125     0.001370
+   USPS roda_adv_ps        4      2007 -0.000307        -0.001089          0.000418 -0.000249   -0.000996     0.000374
+
+===== digit_multiseed_paired_contrasts.csv =====
+ target         contrast  delta_f1  delta_f1_ci_low  delta_f1_ci_high       NPU  NPU_ci_low  NPU_ci_high
+  MNIST ADV_PS_minus_ADV -0.000220        -0.000582          0.000136 -0.000220   -0.000580     0.000140
+MNIST-M ADV_PS_minus_ADV  0.000392        -0.000335          0.001121  0.000422   -0.000289     0.001133
+   SVHN ADV_PS_minus_ADV -0.000089        -0.000542          0.000355 -0.000010   -0.000451     0.000423
+    SYN ADV_PS_minus_ADV -0.000251        -0.000901          0.000401 -0.000293   -0.000942     0.000356
+   USPS ADV_PS_minus_ADV -0.001047        -0.002234          0.000041 -0.000872   -0.001868     0.000003
+
+===== digit_domain_balanced_bootstrap.csv =====
+     method  delta_f1  delta_f1_ci_low  delta_f1_ci_high       NPU  NPU_ci_low  NPU_ci_high
+   roda_adv  0.000029        -0.000212          0.000264 -0.000039   -0.000261     0.000177
+roda_adv_ps -0.000215        -0.000447          0.000005 -0.000233   -0.000448    -0.000024
+
+===== digit_domain_balanced_contrast.csv =====
+        contrast  delta_f1  delta_f1_ci_low  delta_f1_ci_high       NPU  NPU_ci_low  NPU_ci_high
+ADV_PS_minus_ADV -0.000243        -0.000583          0.000076 -0.000195   -0.000493     0.000097
+
+DIGIT_MULTISEED_BOOTSTRAP_PASS

@@ -1,0 +1,3 @@
+attack_version,attack,pgd_steps,pgd_restarts,evaluation_attention,gradient_attention,gradient_preprocessing,rows
+jisa_pgd_budget_sweep_v2,pgd10,10,3,eager,eager,PIL-forward BPDA,1560
+jisa_pgd_budget_sweep_v2,pgd10,10,3,eager,sdpa_surrogate,PIL-forward BPDA,2880

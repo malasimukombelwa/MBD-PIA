@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: MNIST-M_44_roda_adv
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/44/roda_adv/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/44/roda_adv/best.pt
+TARGET: MNIST-M
+SEED: 44
+METHOD: roda_adv
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/44/roda_adv/best.pt",
+  "checkpoint_sha256": "ec939f9403aa61b0f9857445658e27087ae52c0a657fcf77effdf919c4706d94",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "MNIST-M",
+  "seed": 44,
+  "method": "roda_adv",
+  "split": "target_test",
+  "sample_cap": 0,
+  "n_samples": 9000,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.7603333333333333,
+  "semantic_accuracy": 0.761,
+  "complementary_includes_gate": true,
+  "selection_sha256": "bb8e354941028a5ace29a0945825b5ffdd53a33050a915696b2aafd70912fa69"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_test/MNIST-M_44_roda_adv
+SAMPLES: 9000
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.761
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.764973         0.761000                     0
+ 0.25     26            6      6             14  0.000000        0.765174         0.761667                     0
+ 0.50     40            8     10             22 -0.000222        0.765127         0.761889                     0
+ 1.00     85           18     24             43 -0.000667        0.765046         0.763000                     0
+ 2.00    173           36     50             87 -0.001556        0.764993         0.765000                     0
+ 4.00    323           57    102            164 -0.005000        0.763312         0.767333                     0
+ 8.00    532           92    191            249 -0.011000        0.759935         0.771222                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 9000,
+  "semantic_accuracy": 0.761,
+  "fused_accuracy": 0.7603333333333333,
+  "semantic_macro_f1": 0.7649731766997158,
+  "fused_macro_f1": 0.7650458985284416,
+  "delta_macro_f1": 7.272182872586352e-05,
+  "flips": 85,
+  "corrections": 18,
+  "harms": 24,
+  "neutral_flips": 43,
+  "IR": 0.009444444444444445,
+  "CR": 0.002,
+  "HR": 0.0026666666666666666,
+  "NFR": 0.0047777777777777775,
+  "NPU": -0.0006666666666666666,
+  "IY": -0.07058823529411765,
+  "NPU_ci95_low": -0.002111111111111111,
+  "NPU_ci95_high": 0.0006666666666666666,
+  "oracle_accuracy": 0.763,
+  "oracle_gain_over_fusion": 0.0026666666666666666,
+  "threshold_eligible": 9000,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST-M/44/roda_adv/best.pt",
+    "checkpoint_sha256": "ec939f9403aa61b0f9857445658e27087ae52c0a657fcf77effdf919c4706d94",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "MNIST-M",
+    "seed": 44,
+    "method": "roda_adv",
+    "split": "target_test",
+    "sample_cap": 0,
+    "n_samples": 9000,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.7603333333333333,
+    "semantic_accuracy": 0.761,
+    "complementary_includes_gate": true,
+    "selection_sha256": "bb8e354941028a5ace29a0945825b5ffdd53a33050a915696b2aafd70912fa69"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_test/MNIST-M_44_roda_adv
+MBD_ANALYSIS_PASS
+MBD_ADV_TEST_TASK_PASS

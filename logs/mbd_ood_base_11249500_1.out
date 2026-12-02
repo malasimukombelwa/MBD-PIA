@@ -1,0 +1,7 @@
+DATASET=malevis SEED=43
+TEST_CACHE_PASS malevis role=test_final n=5042 dim=1536 contract=/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_test_final_journal_cf8429a97a88d88cbf93/contract.json
+LOCKED_PARTITION_PASS malevis 43 fit= 4701 calibration= 592
+OOD_BASELINE_PASS malevis 43 mahalanobis AUROC= 0.800506 AUPR= 0.290147
+OOD_BASELINE_PASS malevis 43 knn_ood AUROC= 0.726116 AUPR= 0.216059
+OOD_BASELINE_PASS malevis 43 vim AUROC= 0.81842 AUPR= 0.311459
+OOD_PARTITION_COMPLETE malevis 43

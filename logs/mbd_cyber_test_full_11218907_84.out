@@ -1,0 +1,18 @@
+===== CYBER INDEPENDENT TEST =====
+CONFIGURATION: qwen25vl3b_malevis_roda_ps_k2_seed42
+CHECKPOINT: /scratch/malj30/MBD_PIA_2026/checkpoints/qwen_malevis_compatible/roda_ps_k2_seed42/best.pt
+ARCHITECTURE: quantized_residual
+ENCODER: qwen25vl3b
+DATASET: malevis
+METHOD: ps
+SEED: 42
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/malevis_test_final_929ed374db641598c6b4
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+Traceback (most recent call last):
+  File "/home/malj30/workspace/MBD-PIA/scripts/extract_cyber_test.py", line 303, in <module>
+    main()
+  File "/home/malj30/workspace/MBD-PIA/scripts/extract_cyber_test.py", line 83, in main
+    contract["dataset"]
+    ~~~~~~~~^^^^^^^^^^^
+KeyError: 'dataset'

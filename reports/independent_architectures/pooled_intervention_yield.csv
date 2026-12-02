@@ -1,0 +1,13 @@
+encoder,dataset,split,flips,corrections,harms,pooled_IY
+internvl3_2b,malevis,test,2146,679,356,0.15051258154706432
+internvl3_2b,malevis,test_corrupted,43848,9702,11005,-0.02971629264732713
+internvl3_2b,malevis,val,307,134,64,0.2280130293159609
+internvl3_2b,malimg,test,43,27,12,0.3488372093023256
+internvl3_2b,malimg,test_corrupted,4856,1164,491,0.13859143327841844
+internvl3_2b,malimg,val,15,6,7,-0.06666666666666667
+qwen25vl3b,malevis,test,1811,625,265,0.19878520154610713
+qwen25vl3b,malevis,test_corrupted,42061,8748,8011,0.0175221701814032
+qwen25vl3b,malevis,val,274,125,44,0.2956204379562044
+qwen25vl3b,malimg,test,71,35,23,0.16901408450704225
+qwen25vl3b,malimg,test_corrupted,10536,4847,1597,0.3084662110858011
+qwen25vl3b,malimg,val,42,27,12,0.35714285714285715

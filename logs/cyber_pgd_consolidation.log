@@ -1,0 +1,90 @@
+DISCOVERED_CSV_FILES: 901
+
+===== FILE INVENTORY =====
+status
+VALID      888
+SKIPPED     13
+
+===== DATA INTEGRITY =====
+Raw rows: 4440
+Exact duplicates removed: 0
+Unique rows: 4440
+Budget violations: 0
+
+===== PROTOCOL =====
+          attack_version attack  pgd_steps  pgd_restarts evaluation_attention gradient_attention gradient_preprocessing  rows
+jisa_pgd_budget_sweep_v2  pgd10         10             3                eager              eager       PIL-forward BPDA  1560
+jisa_pgd_budget_sweep_v2  pgd10         10             3                eager     sdpa_surrogate       PIL-forward BPDA  2880
+
+===== CONFIGURATION INVENTORY =====
+                                       samples  budgets  rows
+configuration                                                
+internvl3_2b_malevis_linear                104        5   520
+internvl3_2b_malevis_mlp                   104        5   520
+internvl3_2b_malevis_roda_residual_k4      104        5   520
+internvl3_2b_malimg_linear                  96        5   480
+internvl3_2b_malimg_mlp                     96        5   480
+internvl3_2b_malimg_roda_proto_k1           96        5   480
+qwen25vl3b_malimg_linear                    96        5   480
+qwen25vl3b_malimg_mlp                       96        5   480
+qwen25vl3b_malimg_roda_rvq_k2               96        5   480
+
+===== COVERAGE =====
+Configurations: 9
+Budgets: [np.float64(0.5), np.float64(1.0), np.float64(2.0), np.float64(3.0), np.float64(4.0)]
+Missing sample-budget pairs: 0
+
+===== CLEAN_ACCURACY =====
+epsilon_255                                 0.5       1.0       2.0       3.0       4.0
+configuration                                                                          
+internvl3_2b_malevis_linear            0.923077  0.923077  0.923077  0.923077  0.923077
+internvl3_2b_malevis_mlp               0.942308  0.942308  0.942308  0.942308  0.942308
+internvl3_2b_malevis_roda_residual_k4  0.913462  0.913462  0.913462  0.913462  0.913462
+internvl3_2b_malimg_linear             0.937500  0.937500  0.937500  0.937500  0.937500
+internvl3_2b_malimg_mlp                0.947917  0.947917  0.947917  0.947917  0.947917
+internvl3_2b_malimg_roda_proto_k1      0.937500  0.937500  0.937500  0.937500  0.937500
+qwen25vl3b_malimg_linear               0.937500  0.937500  0.937500  0.937500  0.937500
+qwen25vl3b_malimg_mlp                  0.927083  0.927083  0.927083  0.927083  0.927083
+qwen25vl3b_malimg_roda_rvq_k2          0.927083  0.927083  0.927083  0.927083  0.927083
+
+===== ROBUST_ACCURACY =====
+epsilon_255                                 0.5       1.0  2.0  3.0  4.0
+configuration                                                           
+internvl3_2b_malevis_linear            0.019231  0.000000  0.0  0.0  0.0
+internvl3_2b_malevis_mlp               0.105769  0.000000  0.0  0.0  0.0
+internvl3_2b_malevis_roda_residual_k4  0.211538  0.009615  0.0  0.0  0.0
+internvl3_2b_malimg_linear             0.145833  0.000000  0.0  0.0  0.0
+internvl3_2b_malimg_mlp                0.218750  0.000000  0.0  0.0  0.0
+internvl3_2b_malimg_roda_proto_k1      0.291667  0.000000  0.0  0.0  0.0
+qwen25vl3b_malimg_linear               0.083333  0.000000  0.0  0.0  0.0
+qwen25vl3b_malimg_mlp                  0.218750  0.000000  0.0  0.0  0.0
+qwen25vl3b_malimg_roda_rvq_k2          0.250000  0.000000  0.0  0.0  0.0
+
+===== ATTACK_SUCCESS_RATE =====
+epsilon_255                                 0.5       1.0  2.0  3.0  4.0
+configuration                                                           
+internvl3_2b_malevis_linear            0.979167  1.000000  1.0  1.0  1.0
+internvl3_2b_malevis_mlp               0.887755  1.000000  1.0  1.0  1.0
+internvl3_2b_malevis_roda_residual_k4  0.768421  0.989474  1.0  1.0  1.0
+internvl3_2b_malimg_linear             0.844444  1.000000  1.0  1.0  1.0
+internvl3_2b_malimg_mlp                0.769231  1.000000  1.0  1.0  1.0
+internvl3_2b_malimg_roda_proto_k1      0.688889  1.000000  1.0  1.0  1.0
+qwen25vl3b_malimg_linear               0.911111  1.000000  1.0  1.0  1.0
+qwen25vl3b_malimg_mlp                  0.764045  1.000000  1.0  1.0  1.0
+qwen25vl3b_malimg_roda_rvq_k2          0.730337  1.000000  1.0  1.0  1.0
+
+===== PREDICTION_CHANGE_RATE =====
+epsilon_255                                 0.5       1.0       2.0       3.0       4.0
+configuration                                                                          
+internvl3_2b_malevis_linear            0.923077  0.951923  0.942308  0.951923  0.951923
+internvl3_2b_malevis_mlp               0.836538  0.951923  0.961538  0.961538  0.961538
+internvl3_2b_malevis_roda_residual_k4  0.711538  0.923077  0.932692  0.932692  0.932692
+internvl3_2b_malimg_linear             0.802083  0.947917  0.947917  0.947917  0.947917
+internvl3_2b_malimg_mlp                0.770833  0.989583  0.989583  0.989583  0.989583
+internvl3_2b_malimg_roda_proto_k1      0.677083  0.979167  0.989583  1.000000  0.989583
+qwen25vl3b_malimg_linear               0.854167  0.947917  0.947917  0.947917  0.937500
+qwen25vl3b_malimg_mlp                  0.718750  0.947917  0.958333  0.958333  0.968750
+qwen25vl3b_malimg_roda_rvq_k2          0.697917  0.979167  0.968750  0.989583  0.989583
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/reports/cyber_adversarial
+CYBER_PGD_CONSOLIDATION_PASS

@@ -1,0 +1,45 @@
+NEAREST_PROTOTYPE_FIT_PASS internvl3_2b_malimg_seed42
+SOFTTRIPLE_TRAIN_PASS internvl3_2b_malimg_seed42 0.9455930987305985
+INDEPENDENT_ADDITIVE_TRAIN_PASS internvl3_2b_malimg_seed42
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 val identity 0
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test identity 0
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted contrast 0p75
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted contrast 1p25
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted gaussian_blur 0p5
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted gaussian_blur 1
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted gaussian_blur 2
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted gaussian_noise 0p02
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted gaussian_noise 0p05
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted gaussian_noise 0p1
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted jpeg 50
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted jpeg 70
+MBD_DIAGNOSTICS_PASS internvl3_2b_malimg_seed42 test_corrupted jpeg 90
+
+===== CLASSIFICATION RESULTS =====
+     encoder dataset  seed            method split    n  accuracy  macro_f1  balanced_accuracy
+internvl3_2b  malimg    42 nearest_prototype   val 1291  0.728892  0.680525           0.797210
+internvl3_2b  malimg    42        softtriple   val 1291  0.977537  0.945593           0.942254
+internvl3_2b  malimg    42   linear_plus_mlp   val 1291  0.979086  0.947600           0.944807
+internvl3_2b  malimg    42    linear_primary   val 1291  0.978311  0.946981           0.942665
+internvl3_2b  malimg    42 nearest_prototype  test 1642  0.750305  0.711094           0.812578
+internvl3_2b  malimg    42        softtriple  test 1642  0.977467  0.946177           0.945056
+internvl3_2b  malimg    42   linear_plus_mlp  test 1642  0.978076  0.947357           0.944269
+internvl3_2b  malimg    42    linear_primary  test 1642  0.973812  0.941430           0.938998
+
+===== NATIVE FUSION DIAGNOSTICS =====
+         split     corruption level       IR       NPU        IY  delta_f1
+           val       identity     0 0.003098  0.000775  0.250000  0.000619
+          test       identity     0 0.008526  0.004263  0.500000  0.005928
+test_corrupted       contrast  0p75 0.009135  0.003045  0.333333  0.001892
+test_corrupted       contrast  1p25 0.014007  0.003654  0.260870  0.007892
+test_corrupted  gaussian_blur   0p5 0.022533  0.004872  0.216216  0.009607
+test_corrupted  gaussian_blur     1 0.422655  0.065773  0.155620  0.008208
+test_corrupted  gaussian_blur     2 0.367235 -0.007917 -0.021559 -0.016117
+test_corrupted gaussian_noise  0p02 0.014616 -0.001218 -0.083333 -0.008466
+test_corrupted gaussian_noise  0p05 0.118149  0.059074  0.500000  0.021008
+test_corrupted gaussian_noise   0p1 0.174787  0.071255  0.407666  0.019174
+test_corrupted           jpeg    50 0.028624 -0.004263 -0.148936 -0.006553
+test_corrupted           jpeg    70 0.016443  0.006090  0.370370  0.016309
+test_corrupted           jpeg    90 0.010962  0.000000  0.000000 -0.002522
+
+INDEPENDENT_ARCHITECTURE_TASK_PASS internvl3_2b_malimg_seed42

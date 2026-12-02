@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: SYN_44_roda_adv_ps
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SYN/44/roda_adv_ps/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SYN/44/roda_adv_ps/best.pt
+TARGET: SYN
+SEED: 44
+METHOD: roda_adv_ps
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SYN/44/roda_adv_ps/best.pt",
+  "checkpoint_sha256": "ac744be8aa7598b3a2c717c32132383ca9dfc41244592f5a547604be6986d5d9",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "SYN",
+  "seed": 44,
+  "method": "roda_adv_ps",
+  "split": "source_val",
+  "sample_cap": 0,
+  "n_samples": 8230,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.8224787363304982,
+  "semantic_accuracy": 0.823086269744836,
+  "complementary_includes_gate": true,
+  "selection_sha256": "709653c44b561e5d1f70b06ec95a1a58bf5d51924b14a08ef5a865f36e4bd45c"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_full/SYN_44_roda_adv_ps
+SAMPLES: 8230
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.823086269744836
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.825767         0.823086                     0
+ 0.25      8            2      3              3 -0.000122        0.825709         0.823329                     0
+ 0.50     24            6      8             10 -0.000243        0.825681         0.823815                     0
+ 1.00     39            9     14             16 -0.000608        0.825404         0.824180                     0
+ 2.00     83           17     35             31 -0.002187        0.824126         0.825152                     0
+ 4.00    166           38     60             68 -0.002673        0.824313         0.827704                     0
+ 8.00    288           67    103            118 -0.004374        0.823599         0.831227                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 8230,
+  "semantic_accuracy": 0.823086269744836,
+  "fused_accuracy": 0.8224787363304982,
+  "semantic_macro_f1": 0.82576708411227,
+  "fused_macro_f1": 0.8254037948987596,
+  "delta_macro_f1": -0.0003632892135103649,
+  "flips": 39,
+  "corrections": 9,
+  "harms": 14,
+  "neutral_flips": 16,
+  "IR": 0.004738760631834751,
+  "CR": 0.0010935601458080195,
+  "HR": 0.001701093560145808,
+  "NFR": 0.0019441069258809235,
+  "NPU": -0.0006075334143377885,
+  "IY": -0.1282051282051282,
+  "NPU_ci95_low": -0.001701093560145808,
+  "NPU_ci95_high": 0.0006075334143377885,
+  "oracle_accuracy": 0.824179829890644,
+  "oracle_gain_over_fusion": 0.001701093560145808,
+  "threshold_eligible": 8230,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/SYN/44/roda_adv_ps/best.pt",
+    "checkpoint_sha256": "ac744be8aa7598b3a2c717c32132383ca9dfc41244592f5a547604be6986d5d9",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "SYN",
+    "seed": 44,
+    "method": "roda_adv_ps",
+    "split": "source_val",
+    "sample_cap": 0,
+    "n_samples": 8230,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.8224787363304982,
+    "semantic_accuracy": 0.823086269744836,
+    "complementary_includes_gate": true,
+    "selection_sha256": "709653c44b561e5d1f70b06ec95a1a58bf5d51924b14a08ef5a865f36e4bd45c"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_full/SYN_44_roda_adv_ps
+MBD_ANALYSIS_PASS
+MBD_ADV_TASK_PASS

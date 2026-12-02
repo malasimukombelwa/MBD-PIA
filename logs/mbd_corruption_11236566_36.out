@@ -1,0 +1,20 @@
+ARCHITECTURE: prototype_only
+ENCODER: internvl3_2b
+DATASET: malimg
+METHOD: proto
+SEED: 42
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malimg_test_gaussian_noise_0p05_c6ff4635d189afb81961
+BLOCKS: 52
+FEATURE_SHAPE: (1642, 1536)
+CONDITION_PASS internvl3_2b_malimg_roda_proto_k1_seed42__independent_test__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malimg_val_gaussian_noise_0p05_b011ca1d77d191237f6d
+BLOCKS: 41
+FEATURE_SHAPE: (1291, 1536)
+CONDITION_PASS internvl3_2b_malimg_roda_proto_k1_seed42__validation__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/ood_v1/malimg_val_identity_0_96b41d6eb25f27b42e7f
+BLOCKS: 41
+FEATURE_SHAPE: (1291, 1536)
+CONDITION_PASS internvl3_2b_malimg_roda_proto_k1_seed42__validation__identity_0
+TOTAL CONDITIONS: 3
+TOTAL BETA CONFIGURATIONS: 21
+MBD_CORRUPTION_PASS

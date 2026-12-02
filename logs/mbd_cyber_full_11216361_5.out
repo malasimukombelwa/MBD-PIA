@@ -1,0 +1,111 @@
+===== MBD CYBER FULL =====
+CONFIGURATION: internvl3_2b_malevis_roda_pair_k4_seed44
+ARCHITECTURE: quantized_residual
+ENCODER: internvl3_2b
+DATASET: malevis
+METHOD: pair
+SEED: 44
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_val_journal_79e4ab0af67cd831340a
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 1536)
+HISTORICAL_F1: 0.9200570977239644
+REPRODUCED_F1: 0.9200570977239644
+F1_REPRODUCTION_ERROR: 0.0
+{
+  "checkpoint": "/scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/internvl3_2b/malevis/pair/pair_k4_seed44/best.pt",
+  "checkpoint_sha256": "fba0b627e21d13a5cfb30a70afb77d6557a38c521fcfd199196db8184ddf9a63",
+  "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_val_journal_79e4ab0af67cd831340a",
+  "cache_contract_sha256": "79e4ab0af67cd831340ac671073bde82f96ad246924cba5441a52d303b492a66",
+  "encoder": "internvl3_2b",
+  "dataset": "malevis",
+  "method": "pair",
+  "architecture": "quantized_residual",
+  "seed": 44,
+  "split": "validation",
+  "n_samples": 1301,
+  "n_classes": 26,
+  "native_accuracy": 0.9177555726364335,
+  "semantic_accuracy": 0.9162182936202921,
+  "native_macro_f1": 0.9200570977239644,
+  "semantic_macro_f1": 0.918298683543325,
+  "historical_macro_f1": 0.9200570977239644,
+  "historical_f1_error": 0.0,
+  "max_reconstruction_error": 9.5367431640625e-07,
+  "native_prediction_mismatches": 0,
+  "complementary_includes_gate": true,
+  "residual_active": true,
+  "codes_meaningful": true
+}
+MBD_CYBER_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/cyber_full/internvl3_2b_malevis_roda_pair_k4_seed44
+SAMPLES: 1301
+CLASSES: 26
+SEMANTIC_ACCURACY: 0.9162182936202921
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.918299         0.916218                     0
+ 0.25      3            1      1              1  0.000000        0.918185         0.916987                     0
+ 0.50      8            2      3              3 -0.000769        0.917501         0.917756                     0
+ 1.00     17            6      4              7  0.001537        0.920057         0.920830                     0
+ 2.00     28            6     12             10 -0.004612        0.914354         0.920830                     0
+ 4.00     44            8     18             18 -0.007686        0.911537         0.922367                     0
+ 8.00     85           10     43             32 -0.025365        0.894544         0.923905                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 1301,
+  "semantic_accuracy": 0.9162182936202921,
+  "fused_accuracy": 0.9177555726364335,
+  "semantic_macro_f1": 0.918298683543325,
+  "fused_macro_f1": 0.9200570977239644,
+  "delta_macro_f1": 0.0017584141806393783,
+  "flips": 17,
+  "corrections": 6,
+  "harms": 4,
+  "neutral_flips": 7,
+  "IR": 0.013066871637202153,
+  "CR": 0.004611837048424289,
+  "HR": 0.0030745580322828594,
+  "NFR": 0.005380476556495004,
+  "NPU": 0.0015372790161414297,
+  "IY": 0.11764705882352941,
+  "NPU_ci95_low": -0.0030745580322828594,
+  "NPU_ci95_high": 0.006149116064565719,
+  "oracle_accuracy": 0.9208301306687163,
+  "oracle_gain_over_fusion": 0.0030745580322828594,
+  "threshold_eligible": 1301,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/scratch/malj30/RODA_VLM_CYBER_2026/results/journal_vlm_v1/internvl3_2b/malevis/pair/pair_k4_seed44/best.pt",
+    "checkpoint_sha256": "fba0b627e21d13a5cfb30a70afb77d6557a38c521fcfd199196db8184ddf9a63",
+    "cache_path": "/scratch/malj30/RODA_VLM_CYBER_2026/cache/internvl3_2b/malevis_val_journal_79e4ab0af67cd831340a",
+    "cache_contract_sha256": "79e4ab0af67cd831340ac671073bde82f96ad246924cba5441a52d303b492a66",
+    "encoder": "internvl3_2b",
+    "dataset": "malevis",
+    "method": "pair",
+    "architecture": "quantized_residual",
+    "seed": 44,
+    "split": "validation",
+    "n_samples": 1301,
+    "n_classes": 26,
+    "native_accuracy": 0.9177555726364335,
+    "semantic_accuracy": 0.9162182936202921,
+    "native_macro_f1": 0.9200570977239644,
+    "semantic_macro_f1": 0.918298683543325,
+    "historical_macro_f1": 0.9200570977239644,
+    "historical_f1_error": 0.0,
+    "max_reconstruction_error": 9.5367431640625e-07,
+    "native_prediction_mismatches": 0,
+    "complementary_includes_gate": true,
+    "residual_active": true,
+    "codes_meaningful": true
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/cyber_full/internvl3_2b_malevis_roda_pair_k4_seed44
+MBD_ANALYSIS_PASS
+MBD_CYBER_TASK_PASS

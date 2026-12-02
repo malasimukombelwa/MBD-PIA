@@ -1,0 +1,10 @@
+encoder,dataset,method,normalized_robustness_auc_0_to_4,nonmonotonic_increases
+internvl3_2b,malevis,linear,0.060096153846153855,0
+internvl3_2b,malevis,mlp,0.07211538461538462,0
+internvl3_2b,malevis,roda_residual_k4,0.08533653846153846,0
+internvl3_2b,malimg,linear,0.07682291666666666,0
+internvl3_2b,malimg,mlp,0.08658854166666666,0
+internvl3_2b,malimg,roda_proto_k1,0.09505208333333334,0
+qwen25vl3b,malimg,linear,0.06901041666666666,0
+qwen25vl3b,malimg,mlp,0.08528645833333334,0
+qwen25vl3b,malimg,roda_rvq_k2,0.08919270833333334,0

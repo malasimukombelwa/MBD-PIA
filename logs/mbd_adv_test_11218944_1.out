@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: MNIST_42_roda_adv_ps
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST/42/roda_adv_ps/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST/42/roda_adv_ps/best.pt
+TARGET: MNIST
+SEED: 42
+METHOD: roda_adv_ps
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST/42/roda_adv_ps/best.pt",
+  "checkpoint_sha256": "6c89f24002fc500251786ebaffb1eac711772dd18331ffe9258461fe70569169",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "MNIST",
+  "seed": 42,
+  "method": "roda_adv_ps",
+  "split": "target_test",
+  "sample_cap": 0,
+  "n_samples": 10000,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.968,
+  "semantic_accuracy": 0.9679,
+  "complementary_includes_gate": true,
+  "selection_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_test/MNIST_42_roda_adv_ps
+SAMPLES: 10000
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.9679
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips     NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.0000        0.967889           0.9679                     0
+ 0.25      1            0      1              0 -0.0001        0.967785           0.9679                     0
+ 0.50      4            2      2              0  0.0000        0.967881           0.9681                     0
+ 1.00      7            4      3              0  0.0001        0.967983           0.9683                     0
+ 2.00     14            7      7              0  0.0000        0.967896           0.9686                     0
+ 4.00     28           11     14              3 -0.0003        0.967590           0.9690                     0
+ 8.00     57           22     27              8 -0.0005        0.967356           0.9701                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 10000,
+  "semantic_accuracy": 0.9679,
+  "fused_accuracy": 0.968,
+  "semantic_macro_f1": 0.9678889340207133,
+  "fused_macro_f1": 0.9679831167934673,
+  "delta_macro_f1": 9.418277275397013e-05,
+  "flips": 7,
+  "corrections": 4,
+  "harms": 3,
+  "neutral_flips": 0,
+  "IR": 0.0007,
+  "CR": 0.0004,
+  "HR": 0.0003,
+  "NFR": 0.0,
+  "NPU": 0.0001,
+  "IY": 0.14285714285714285,
+  "NPU_ci95_low": -0.0004,
+  "NPU_ci95_high": 0.0006,
+  "oracle_accuracy": 0.9682999999999999,
+  "oracle_gain_over_fusion": 0.0003,
+  "threshold_eligible": 10000,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/MNIST/42/roda_adv_ps/best.pt",
+    "checkpoint_sha256": "6c89f24002fc500251786ebaffb1eac711772dd18331ffe9258461fe70569169",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "MNIST",
+    "seed": 42,
+    "method": "roda_adv_ps",
+    "split": "target_test",
+    "sample_cap": 0,
+    "n_samples": 10000,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.968,
+    "semantic_accuracy": 0.9679,
+    "complementary_includes_gate": true,
+    "selection_sha256": "9e1c19b3fdc185411bd1a987deb6a9fda2531116aac060a84c4d878854d1c099"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_test/MNIST_42_roda_adv_ps
+MBD_ANALYSIS_PASS
+MBD_ADV_TEST_TASK_PASS

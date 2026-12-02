@@ -1,0 +1,33 @@
+{
+  "beta": 1.0,
+  "n": 4,
+  "semantic_accuracy": 0.5,
+  "fused_accuracy": 0.5,
+  "semantic_macro_f1": 0.13333333333333333,
+  "fused_macro_f1": 0.2333333333333333,
+  "delta_macro_f1": 0.09999999999999998,
+  "flips": 3,
+  "corrections": 1,
+  "harms": 1,
+  "neutral_flips": 1,
+  "IR": 0.75,
+  "CR": 0.25,
+  "HR": 0.25,
+  "NFR": 0.25,
+  "NPU": 0.0,
+  "IY": 0.0,
+  "NPU_ci95_low": -0.25,
+  "NPU_ci95_high": 0.25,
+  "oracle_accuracy": 0.75,
+  "oracle_gain_over_fusion": 0.25,
+  "threshold_eligible": 4,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "experiment": "intervention_decomposition",
+    "seed": 42,
+    "n_samples": 4,
+    "n_classes": 5,
+    "synthetic": true
+  }
+}

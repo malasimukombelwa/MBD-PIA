@@ -1,0 +1,100 @@
+ARCHITECTURE: quantized_residual
+ENCODER: qwen25vl3b
+DATASET: malevis
+METHOD: pair
+SEED: 42
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_contrast_0p75_5f55e8970cd3dbe3e877
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__contrast_0p75
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_contrast_1p25_636c62428a7b5ba9b48e
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__contrast_1p25
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_gaussian_blur_0p5_e1871a0626d0aa727fa0
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__gaussian_blur_0p5
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_gaussian_blur_1_3ef77756da69f74b536f
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__gaussian_blur_1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_gaussian_blur_2_9f4ed38d1c73e5e7c658
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__gaussian_blur_2
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_gaussian_noise_0p02_a220bdbf0083a19748ef
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__gaussian_noise_0p02
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_gaussian_noise_0p05_36b34391b9be43718d87
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_gaussian_noise_0p1_0e2e05d020e240bfe7b0
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__gaussian_noise_0p1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_jpeg_50_5faac8e5519441a1f312
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__jpeg_50
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_jpeg_70_35764521fb8ff429809c
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__jpeg_70
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_test_final_jpeg_90_81b4dc3ad76e9bf70555
+BLOCKS: 158
+FEATURE_SHAPE: (5042, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__independent_test__jpeg_90
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_contrast_0p75_3998d05da6e3be9ac4e5
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__contrast_0p75
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_contrast_1p25_bd29bcdef0a97598cc44
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__contrast_1p25
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_gaussian_blur_0p5_5dda4270dc8e4bd613ff
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__gaussian_blur_0p5
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_gaussian_blur_1_cbf084ed079ecb197b50
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__gaussian_blur_1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_gaussian_blur_2_b896829905492cf14153
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__gaussian_blur_2
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_gaussian_noise_0p02_24e49de83080195c3130
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__gaussian_noise_0p02
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_gaussian_noise_0p05_843d63ec60906a3912bc
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__gaussian_noise_0p05
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_gaussian_noise_0p1_4346ef6f3bb8b4954751
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__gaussian_noise_0p1
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_identity_0_243612b06d8577333935
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__identity_0
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_jpeg_50_f73a7cb1befdb2eccdd7
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__jpeg_50
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_jpeg_70_bf0948742a5f98085582
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__jpeg_70
+CACHE: /scratch/malj30/RODA_VLM_CYBER_2026/cache/qwen25vl3b/ood_v1/malevis_val_jpeg_90_49f3da4e1c4f3bb44586
+BLOCKS: 41
+FEATURE_SHAPE: (1301, 2048)
+CONDITION_PASS qwen25vl3b_malevis_roda_pair_k4_seed42__validation__jpeg_90
+TOTAL CONDITIONS: 23
+TOTAL BETA CONFIGURATIONS: 161
+MBD_CORRUPTION_PASS

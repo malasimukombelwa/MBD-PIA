@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: USPS_46_roda_adv
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/46/roda_adv/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/46/roda_adv/best.pt
+TARGET: USPS
+SEED: 46
+METHOD: roda_adv
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/46/roda_adv/best.pt",
+  "checkpoint_sha256": "162d4c9b57aca4055b8cca5747b951db24d80e150ca80cb45a5ec68ef7aa2d29",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "USPS",
+  "seed": 46,
+  "method": "roda_adv",
+  "split": "source_val",
+  "sample_cap": 0,
+  "n_samples": 10000,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.8604,
+  "semantic_accuracy": 0.8591,
+  "complementary_includes_gate": true,
+  "selection_sha256": "0e459be22cd706bca731ed1a380a784b5f953f7bd512819551ebb24db03ae42c"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_full/USPS_46_roda_adv
+SAMPLES: 10000
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.8591
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips    NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0 0.0000        0.860833           0.8591                     0
+ 0.25     13            4      1              8 0.0003        0.861120           0.8595                     0
+ 0.50     26            9      2             15 0.0007        0.861519           0.8600                     0
+ 1.00     60           20      7             33 0.0013        0.862159           0.8611                     0
+ 2.00    119           37     22             60 0.0015        0.862484           0.8628                     0
+ 4.00    221           60     41            120 0.0019        0.863077           0.8651                     0
+ 8.00    402          111     97            194 0.0014        0.863240           0.8702                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 10000,
+  "semantic_accuracy": 0.8591,
+  "fused_accuracy": 0.8604,
+  "semantic_macro_f1": 0.8608327923233692,
+  "fused_macro_f1": 0.8621588996814943,
+  "delta_macro_f1": 0.001326107358125106,
+  "flips": 60,
+  "corrections": 20,
+  "harms": 7,
+  "neutral_flips": 33,
+  "IR": 0.006,
+  "CR": 0.002,
+  "HR": 0.0007,
+  "NFR": 0.0033,
+  "NPU": 0.0013,
+  "IY": 0.21666666666666667,
+  "NPU_ci95_low": 0.0003,
+  "NPU_ci95_high": 0.0023,
+  "oracle_accuracy": 0.8611,
+  "oracle_gain_over_fusion": 0.0007,
+  "threshold_eligible": 10000,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/46/roda_adv/best.pt",
+    "checkpoint_sha256": "162d4c9b57aca4055b8cca5747b951db24d80e150ca80cb45a5ec68ef7aa2d29",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "USPS",
+    "seed": 46,
+    "method": "roda_adv",
+    "split": "source_val",
+    "sample_cap": 0,
+    "n_samples": 10000,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.8604,
+    "semantic_accuracy": 0.8591,
+    "complementary_includes_gate": true,
+    "selection_sha256": "0e459be22cd706bca731ed1a380a784b5f953f7bd512819551ebb24db03ae42c"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_full/USPS_46_roda_adv
+MBD_ANALYSIS_PASS
+MBD_ADV_TASK_PASS

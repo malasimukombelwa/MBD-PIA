@@ -1,0 +1,45 @@
+NEAREST_PROTOTYPE_FIT_PASS qwen25vl3b_malevis_seed42
+SOFTTRIPLE_TRAIN_PASS qwen25vl3b_malevis_seed42 0.8953270778171443
+INDEPENDENT_ADDITIVE_TRAIN_PASS qwen25vl3b_malevis_seed42
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 val identity 0
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test identity 0
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted contrast 0p75
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted contrast 1p25
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted gaussian_blur 0p5
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted gaussian_blur 1
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted gaussian_blur 2
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted gaussian_noise 0p02
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted gaussian_noise 0p05
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted gaussian_noise 0p1
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted jpeg 50
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted jpeg 70
+MBD_DIAGNOSTICS_PASS qwen25vl3b_malevis_seed42 test_corrupted jpeg 90
+
+===== CLASSIFICATION RESULTS =====
+   encoder dataset  seed            method split    n  accuracy  macro_f1  balanced_accuracy
+qwen25vl3b malevis    42 nearest_prototype   val 1301  0.558032  0.522290           0.567876
+qwen25vl3b malevis    42        softtriple   val 1301  0.897771  0.895327           0.900377
+qwen25vl3b malevis    42   linear_plus_mlp   val 1301  0.887010  0.886623           0.889562
+qwen25vl3b malevis    42    linear_primary   val 1301  0.869331  0.870253           0.872301
+qwen25vl3b malevis    42 nearest_prototype  test 5042  0.478382  0.488083           0.577982
+qwen25vl3b malevis    42        softtriple  test 5042  0.793138  0.845576           0.899966
+qwen25vl3b malevis    42   linear_plus_mlp  test 5042  0.789171  0.840281           0.890914
+qwen25vl3b malevis    42    linear_primary  test 5042  0.764181  0.818527           0.875347
+
+===== NATIVE FUSION DIAGNOSTICS =====
+         split     corruption level       IR       NPU        IY  delta_f1
+           val       identity     0 0.069178  0.017679  0.255556  0.016370
+          test       identity     0 0.119199  0.024990  0.209651  0.021754
+test_corrupted       contrast  0p75 0.208647  0.007735  0.037072  0.004461
+test_corrupted       contrast  1p25 0.143395  0.023998  0.167358  0.020161
+test_corrupted  gaussian_blur   0p5 0.328044 -0.026180 -0.079807 -0.061755
+test_corrupted  gaussian_blur     1 0.394090 -0.049980 -0.126824 -0.008896
+test_corrupted  gaussian_blur     2 0.584689 -0.047203 -0.080733 -0.016500
+test_corrupted gaussian_noise  0p02 0.131892  0.024792  0.187970  0.021136
+test_corrupted gaussian_noise  0p05 0.162237  0.021618  0.133252  0.017286
+test_corrupted gaussian_noise   0p1 0.243951  0.000793  0.003252 -0.021116
+test_corrupted           jpeg    50 0.191392  0.023007  0.120207  0.016956
+test_corrupted           jpeg    70 0.166402  0.014280  0.085816  0.007906
+test_corrupted           jpeg    90 0.123959  0.033122  0.267200  0.029539
+
+INDEPENDENT_ARCHITECTURE_TASK_PASS qwen25vl3b_malevis_seed42

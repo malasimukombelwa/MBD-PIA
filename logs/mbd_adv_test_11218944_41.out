@@ -1,0 +1,97 @@
+===== MBD DIGIT FULL =====
+CONFIGURATION: USPS_44_roda_adv_ps
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/44/roda_adv_ps/best.pt
+CHECKPOINT: /project/def-missro01/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/44/roda_adv_ps/best.pt
+TARGET: USPS
+SEED: 44
+METHOD: roda_adv_ps
+CACHE: /lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f
+FEATURE SHAPE: (163883, 2048)
+AVAILABLE ROLES:
+role
+source_train    96561
+target_test     56592
+source_val      10730
+Name: count, dtype: int64
+{
+  "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/44/roda_adv_ps/best.pt",
+  "checkpoint_sha256": "19857882f2e22fa2871461745836257298983842f6ff0416ba9abc82f6e162ee",
+  "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+  "target": "USPS",
+  "seed": 44,
+  "method": "roda_adv_ps",
+  "split": "target_test",
+  "sample_cap": 0,
+  "n_samples": 2007,
+  "n_classes": 10,
+  "native_prediction_mismatches": 0,
+  "native_accuracy": 0.909317389138017,
+  "semantic_accuracy": 0.9098156452416543,
+  "complementary_includes_gate": true,
+  "selection_sha256": "951b6cdbe57b44b779759e0734debd45065aad7aa045478a305c1703cbdfd360"
+}
+MBD_COMPONENT_EXTRACTION_PASS
+===== MBD-PIA ANALYSIS =====
+INPUT: /scratch/malj30/MBD_PIA_2026/predictions/digit_adv_test/USPS_44_roda_adv_ps
+SAMPLES: 2007
+CLASSES: 10
+SEMANTIC_ACCURACY: 0.9098156452416543
+
+===== INTERVENTION METRICS =====
+ beta  flips  corrections  harms  neutral_flips       NPU  fused_macro_f1  oracle_accuracy  threshold_mismatches
+ 0.00      0            0      0              0  0.000000        0.905553         0.909816                     0
+ 0.25      2            0      2              0 -0.000997        0.904435         0.909816                     0
+ 0.50      6            2      2              2  0.000000        0.905231         0.910812                     0
+ 1.00      7            2      3              2 -0.000498        0.904830         0.910812                     0
+ 2.00      8            2      4              2 -0.000997        0.904430         0.910812                     0
+ 4.00     15            3      5              7 -0.000997        0.904404         0.911310                     0
+ 8.00     27            8      8             11  0.000000        0.905292         0.913802                     0
+
+===== NATIVE FUSION SUMMARY =====
+{
+  "beta": 1.0,
+  "n": 2007,
+  "semantic_accuracy": 0.9098156452416543,
+  "fused_accuracy": 0.909317389138017,
+  "semantic_macro_f1": 0.9055526188906006,
+  "fused_macro_f1": 0.9048298347958165,
+  "delta_macro_f1": -0.0007227840947841013,
+  "flips": 7,
+  "corrections": 2,
+  "harms": 3,
+  "neutral_flips": 2,
+  "IR": 0.003487792725460887,
+  "CR": 0.000996512207274539,
+  "HR": 0.0014947683109118087,
+  "NFR": 0.000996512207274539,
+  "NPU": -0.0004982561036372695,
+  "IY": -0.14285714285714285,
+  "NPU_ci95_low": -0.002491280518186348,
+  "NPU_ci95_high": 0.0014947683109118087,
+  "oracle_accuracy": 0.9108121574489288,
+  "oracle_gain_over_fusion": 0.0014947683109118087,
+  "threshold_eligible": 2007,
+  "threshold_excluded": 0,
+  "threshold_mismatches": 0,
+  "source_metadata": {
+    "checkpoint": "/lustre06/project/6099765/RODA_VLM/runs/d343d6c21ee8a8f39711/qwen25vl3b/USPS/44/roda_adv_ps/best.pt",
+    "checkpoint_sha256": "19857882f2e22fa2871461745836257298983842f6ff0416ba9abc82f6e162ee",
+    "cache_path": "/lustre06/project/6099765/RODA_VLM/features/qwen25vl3b/72eb47fb219a48d1b84f",
+    "target": "USPS",
+    "seed": 44,
+    "method": "roda_adv_ps",
+    "split": "target_test",
+    "sample_cap": 0,
+    "n_samples": 2007,
+    "n_classes": 10,
+    "native_prediction_mismatches": 0,
+    "native_accuracy": 0.909317389138017,
+    "semantic_accuracy": 0.9098156452416543,
+    "complementary_includes_gate": true,
+    "selection_sha256": "951b6cdbe57b44b779759e0734debd45065aad7aa045478a305c1703cbdfd360"
+  }
+}
+
+OUTPUT: /scratch/malj30/MBD_PIA_2026/diagnostics/digit_adv_test/USPS_44_roda_adv_ps
+MBD_ANALYSIS_PASS
+MBD_ADV_TEST_TASK_PASS

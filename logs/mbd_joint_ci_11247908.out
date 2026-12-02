@@ -1,0 +1,102 @@
+BOOTSTRAP_PROGRESS malevis 2000 / 20000
+BOOTSTRAP_PROGRESS malevis 4000 / 20000
+BOOTSTRAP_PROGRESS malevis 6000 / 20000
+BOOTSTRAP_PROGRESS malevis 8000 / 20000
+BOOTSTRAP_PROGRESS malevis 10000 / 20000
+BOOTSTRAP_PROGRESS malevis 12000 / 20000
+BOOTSTRAP_PROGRESS malevis 14000 / 20000
+BOOTSTRAP_PROGRESS malevis 16000 / 20000
+BOOTSTRAP_PROGRESS malevis 18000 / 20000
+BOOTSTRAP_PROGRESS malevis 20000 / 20000
+DATASET_PASS malevis
+BOOTSTRAP_PROGRESS malimg 2000 / 20000
+BOOTSTRAP_PROGRESS malimg 4000 / 20000
+BOOTSTRAP_PROGRESS malimg 6000 / 20000
+BOOTSTRAP_PROGRESS malimg 8000 / 20000
+BOOTSTRAP_PROGRESS malimg 10000 / 20000
+BOOTSTRAP_PROGRESS malimg 12000 / 20000
+BOOTSTRAP_PROGRESS malimg 14000 / 20000
+BOOTSTRAP_PROGRESS malimg 16000 / 20000
+BOOTSTRAP_PROGRESS malimg 18000 / 20000
+BOOTSTRAP_PROGRESS malimg 20000 / 20000
+DATASET_PASS malimg
+
+===== ADJUSTED CYBER EFFECTS =====
+dataset                               variant   metric    effect  ci95_low  ci95_high  adjusted_ci_low  adjusted_ci_high  adjusted_alpha  bootstrap_repetitions adjusted_outcome
+malevis     internvl3_2b_malevis_roda_pair_k2 delta_f1 -0.003108 -0.004503  -0.001699        -0.005385         -0.000823        0.001042                  20000         negative
+malevis     internvl3_2b_malevis_roda_pair_k2      NPU -0.002843 -0.004297  -0.001388        -0.005223         -0.000529        0.001042                  20000         negative
+malevis     internvl3_2b_malevis_roda_pair_k4 delta_f1  0.000079 -0.001395   0.001590        -0.002301          0.002621        0.001042                  20000    includes_zero
+malevis     internvl3_2b_malevis_roda_pair_k4      NPU -0.002049 -0.003636  -0.000529        -0.004562          0.000529        0.001042                  20000    includes_zero
+malevis       internvl3_2b_malevis_roda_ps_k2 delta_f1 -0.000535 -0.001650   0.000602        -0.002370          0.001346        0.001042                  20000    includes_zero
+malevis       internvl3_2b_malevis_roda_ps_k2      NPU -0.000529 -0.001653   0.000595        -0.002446          0.001322        0.001042                  20000    includes_zero
+malevis       internvl3_2b_malevis_roda_ps_k4 delta_f1  0.000447 -0.000864   0.001731        -0.001712          0.002561        0.001042                  20000    includes_zero
+malevis       internvl3_2b_malevis_roda_ps_k4      NPU -0.001653 -0.003107  -0.000264        -0.004033          0.000595        0.001042                  20000    includes_zero
+malevis internvl3_2b_malevis_roda_residual_k2 delta_f1 -0.000717 -0.001707   0.000280        -0.002309          0.000922        0.001042                  20000    includes_zero
+malevis internvl3_2b_malevis_roda_residual_k2      NPU -0.000926 -0.001983   0.000132        -0.002644          0.000832        0.001042                  20000    includes_zero
+malevis internvl3_2b_malevis_roda_residual_k4 delta_f1 -0.000738 -0.001779   0.000315        -0.002546          0.001001        0.001042                  20000    includes_zero
+malevis internvl3_2b_malevis_roda_residual_k4      NPU -0.000463 -0.001521   0.000595        -0.002352          0.001388        0.001042                  20000    includes_zero
+malevis      internvl3_2b_malevis_roda_rvq_k2 delta_f1 -0.003382 -0.004918  -0.001888        -0.005877         -0.000961        0.001042                  20000         negative
+malevis      internvl3_2b_malevis_roda_rvq_k2      NPU -0.002314 -0.003834  -0.000793        -0.004865          0.000198        0.001042                  20000    includes_zero
+malevis      internvl3_2b_malevis_roda_rvq_k4 delta_f1 -0.000205 -0.001703   0.001303        -0.002740          0.002323        0.001042                  20000    includes_zero
+malevis      internvl3_2b_malevis_roda_rvq_k4      NPU -0.002248 -0.003834  -0.000727        -0.004760          0.000198        0.001042                  20000    includes_zero
+malevis       qwen25vl3b_malevis_roda_pair_k2 delta_f1 -0.002590 -0.003829  -0.001386        -0.004624         -0.000544        0.001042                  20000         negative
+malevis       qwen25vl3b_malevis_roda_pair_k2      NPU -0.003504 -0.004958  -0.002116        -0.005950         -0.001190        0.001042                  20000         negative
+malevis       qwen25vl3b_malevis_roda_pair_k4 delta_f1  0.001505  0.000577   0.002432        -0.000056          0.003094        0.001042                  20000    includes_zero
+malevis       qwen25vl3b_malevis_roda_pair_k4      NPU  0.000066 -0.000859   0.000992        -0.001587          0.001719        0.001042                  20000    includes_zero
+malevis         qwen25vl3b_malevis_roda_ps_k2 delta_f1 -0.001943 -0.003130  -0.000770        -0.003928          0.000015        0.001042                  20000    includes_zero
+malevis         qwen25vl3b_malevis_roda_ps_k2      NPU -0.003834 -0.005289  -0.002446        -0.006347         -0.001521        0.001042                  20000         negative
+malevis         qwen25vl3b_malevis_roda_ps_k4 delta_f1  0.002041  0.000930   0.003212         0.000298          0.003956        0.001042                  20000         positive
+malevis         qwen25vl3b_malevis_roda_ps_k4      NPU  0.000727 -0.000397   0.001917        -0.001190          0.002644        0.001042                  20000    includes_zero
+malevis   qwen25vl3b_malevis_roda_residual_k2 delta_f1 -0.001373 -0.002193  -0.000550        -0.002799         -0.000026        0.001042                  20000         negative
+malevis   qwen25vl3b_malevis_roda_residual_k2      NPU -0.001190 -0.002116  -0.000264        -0.002777          0.000331        0.001042                  20000    includes_zero
+malevis   qwen25vl3b_malevis_roda_residual_k4 delta_f1 -0.001448 -0.002352  -0.000557        -0.002993          0.000089        0.001042                  20000    includes_zero
+malevis   qwen25vl3b_malevis_roda_residual_k4      NPU -0.001785 -0.002843  -0.000727        -0.003636          0.000000        0.001042                  20000    includes_zero
+malevis        qwen25vl3b_malevis_roda_rvq_k2 delta_f1 -0.003699 -0.005021  -0.002395        -0.005958         -0.001459        0.001042                  20000         negative
+malevis        qwen25vl3b_malevis_roda_rvq_k2      NPU -0.004826 -0.006347  -0.003306        -0.007443         -0.002314        0.001042                  20000         negative
+malevis        qwen25vl3b_malevis_roda_rvq_k4 delta_f1  0.001184  0.000174   0.002191        -0.000506          0.002915        0.001042                  20000    includes_zero
+malevis        qwen25vl3b_malevis_roda_rvq_k4      NPU  0.000331 -0.000727   0.001388        -0.001454          0.002116        0.001042                  20000    includes_zero
+ malimg      internvl3_2b_malimg_roda_pair_k2 delta_f1 -0.000781 -0.002094   0.000000        -0.003270          0.000000        0.001042                  20000    includes_zero
+ malimg      internvl3_2b_malimg_roda_pair_k2      NPU -0.000406 -0.001015   0.000000        -0.001540          0.000000        0.001042                  20000    includes_zero
+ malimg        internvl3_2b_malimg_roda_ps_k2 delta_f1 -0.000267 -0.000832   0.000000        -0.001545          0.000000        0.001042                  20000    includes_zero
+ malimg        internvl3_2b_malimg_roda_ps_k2      NPU -0.000203 -0.000609   0.000000        -0.001134          0.000000        0.001042                  20000    includes_zero
+ malimg  internvl3_2b_malimg_roda_residual_k2 delta_f1  0.000000  0.000000   0.000000         0.000000          0.000000        0.001042                  20000    includes_zero
+ malimg  internvl3_2b_malimg_roda_residual_k2      NPU  0.000000  0.000000   0.000000         0.000000          0.000000        0.001042                  20000    includes_zero
+ malimg       internvl3_2b_malimg_roda_rvq_k2 delta_f1  0.000000  0.000000   0.000000         0.000000          0.000000        0.001042                  20000    includes_zero
+ malimg       internvl3_2b_malimg_roda_rvq_k2      NPU  0.000000  0.000000   0.000000         0.000000          0.000000        0.001042                  20000    includes_zero
+ malimg        qwen25vl3b_malimg_roda_pair_k2 delta_f1 -0.001136 -0.002924   0.000000        -0.004521          0.000000        0.001042                  20000    includes_zero
+ malimg        qwen25vl3b_malimg_roda_pair_k2      NPU -0.000609 -0.001421   0.000000        -0.002030          0.000000        0.001042                  20000    includes_zero
+ malimg          qwen25vl3b_malimg_roda_ps_k2 delta_f1 -0.000890 -0.002742   0.000451        -0.004504          0.000965        0.001042                  20000    includes_zero
+ malimg          qwen25vl3b_malimg_roda_ps_k2      NPU -0.000406 -0.001218   0.000406        -0.002030          0.000812        0.001042                  20000    includes_zero
+ malimg    qwen25vl3b_malimg_roda_residual_k2 delta_f1  0.000000  0.000000   0.000000         0.000000          0.000000        0.001042                  20000    includes_zero
+ malimg    qwen25vl3b_malimg_roda_residual_k2      NPU  0.000000  0.000000   0.000000         0.000000          0.000000        0.001042                  20000    includes_zero
+ malimg         qwen25vl3b_malimg_roda_rvq_k2 delta_f1 -0.001131 -0.002904   0.000000        -0.004389          0.000000        0.001042                  20000    includes_zero
+ malimg         qwen25vl3b_malimg_roda_rvq_k2      NPU -0.000609 -0.001421   0.000000        -0.002030          0.000000        0.001042                  20000    includes_zero
+
+===== K4 MINUS K2 CONTRASTS =====
+dataset                            variant_k4                            variant_k2   metric    effect  ci95_low  ci95_high  adjusted_ci_low  adjusted_ci_high  bootstrap_repetitions adjusted_outcome
+malevis     internvl3_2b_malevis_roda_pair_k4     internvl3_2b_malevis_roda_pair_k2 delta_f1  0.003188  0.001223   0.005215         0.000289          0.006284                  20000         positive
+malevis     internvl3_2b_malevis_roda_pair_k4     internvl3_2b_malevis_roda_pair_k2      NPU  0.000793 -0.001256   0.002843        -0.002248          0.003901                  20000    includes_zero
+malevis       internvl3_2b_malevis_roda_ps_k4       internvl3_2b_malevis_roda_ps_k2 delta_f1  0.000981 -0.000734   0.002656        -0.001532          0.003503                  20000    includes_zero
+malevis       internvl3_2b_malevis_roda_ps_k4       internvl3_2b_malevis_roda_ps_k2      NPU -0.001124 -0.002909   0.000595        -0.003768          0.001388                  20000    includes_zero
+malevis internvl3_2b_malevis_roda_residual_k4 internvl3_2b_malevis_roda_residual_k2 delta_f1 -0.000021 -0.001433   0.001379        -0.002171          0.002115                  20000    includes_zero
+malevis internvl3_2b_malevis_roda_residual_k4 internvl3_2b_malevis_roda_residual_k2      NPU  0.000463 -0.001058   0.001983        -0.001785          0.002777                  20000    includes_zero
+malevis      internvl3_2b_malevis_roda_rvq_k4      internvl3_2b_malevis_roda_rvq_k2 delta_f1  0.003177  0.000999   0.005391        -0.000132          0.006451                  20000    includes_zero
+malevis      internvl3_2b_malevis_roda_rvq_k4      internvl3_2b_malevis_roda_rvq_k2      NPU  0.000066 -0.002116   0.002314        -0.003306          0.003372                  20000    includes_zero
+malevis       qwen25vl3b_malevis_roda_pair_k4       qwen25vl3b_malevis_roda_pair_k2 delta_f1  0.004096  0.002586   0.005603         0.001828          0.006339                  20000         positive
+malevis       qwen25vl3b_malevis_roda_pair_k4       qwen25vl3b_malevis_roda_pair_k2      NPU  0.003570  0.001917   0.005289         0.001058          0.006082                  20000         positive
+malevis         qwen25vl3b_malevis_roda_ps_k4         qwen25vl3b_malevis_roda_ps_k2 delta_f1  0.003983  0.002370   0.005619         0.001588          0.006492                  20000         positive
+malevis         qwen25vl3b_malevis_roda_ps_k4         qwen25vl3b_malevis_roda_ps_k2      NPU  0.004562  0.002711   0.006413         0.001785          0.007471                  20000         positive
+malevis   qwen25vl3b_malevis_roda_residual_k4   qwen25vl3b_malevis_roda_residual_k2 delta_f1 -0.000075 -0.001210   0.001050        -0.001746          0.001648                  20000    includes_zero
+malevis   qwen25vl3b_malevis_roda_residual_k4   qwen25vl3b_malevis_roda_residual_k2      NPU -0.000595 -0.001917   0.000661        -0.002578          0.001322                  20000    includes_zero
+malevis        qwen25vl3b_malevis_roda_rvq_k4        qwen25vl3b_malevis_roda_rvq_k2 delta_f1  0.004883  0.003261   0.006510         0.002376          0.007328                  20000         positive
+malevis        qwen25vl3b_malevis_roda_rvq_k4        qwen25vl3b_malevis_roda_rvq_k2      NPU  0.005157  0.003306   0.007074         0.002380          0.008049                  20000         positive
+
+===== MULTIPLICITY SUMMARY =====
+metric    adjusted_outcome
+NPU       includes_zero       20
+          negative             4
+delta_f1  includes_zero       18
+          negative             5
+          positive             1
+
+CYBER_JOINT_INFERENCE_PASS

@@ -1,0 +1,46 @@
+internvl3_2b_malevis_roda_pair_k2 F1: -0.003108 CI: [np.float64(-0.004519), np.float64(-0.001666)] NPU: -0.002843
+internvl3_2b_malevis_roda_pair_k4 F1: 7.9e-05 CI: [np.float64(-0.001382), np.float64(0.001584)] NPU: -0.002049
+internvl3_2b_malevis_roda_proto_k1 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+internvl3_2b_malevis_roda_proto_k2 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+internvl3_2b_malevis_roda_proto_k4 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+internvl3_2b_malevis_roda_ps_k2 F1: -0.000535 CI: [np.float64(-0.001665), np.float64(0.000567)] NPU: -0.000529
+internvl3_2b_malevis_roda_ps_k4 F1: 0.000447 CI: [np.float64(-0.000806), np.float64(0.001759)] NPU: -0.001653
+internvl3_2b_malevis_roda_residual_k2 F1: -0.000717 CI: [np.float64(-0.001666), np.float64(0.000245)] NPU: -0.000926
+internvl3_2b_malevis_roda_residual_k4 F1: -0.000738 CI: [np.float64(-0.001801), np.float64(0.000347)] NPU: -0.000463
+internvl3_2b_malevis_roda_rvq_k2 F1: -0.003382 CI: [np.float64(-0.004848), np.float64(-0.001926)] NPU: -0.002314
+internvl3_2b_malevis_roda_rvq_k4 F1: -0.000205 CI: [np.float64(-0.00166), np.float64(0.001319)] NPU: -0.002248
+internvl3_2b_malimg_roda_pair_k2 F1: -0.000781 CI: [np.float64(-0.002089), np.float64(0.0)] NPU: -0.000406
+internvl3_2b_malimg_roda_proto_k1 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+internvl3_2b_malimg_roda_proto_k2 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+internvl3_2b_malimg_roda_ps_k2 F1: -0.000267 CI: [np.float64(-0.000846), np.float64(0.0)] NPU: -0.000203
+internvl3_2b_malimg_roda_residual_k2 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+internvl3_2b_malimg_roda_rvq_k2 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+qwen25vl3b_malevis_roda_pair_k2 F1: -0.00259 CI: [np.float64(-0.003787), np.float64(-0.001399)] NPU: -0.003504
+qwen25vl3b_malevis_roda_pair_k4 F1: 0.001505 CI: [np.float64(0.000571), np.float64(0.002436)] NPU: 6.6e-05
+qwen25vl3b_malevis_roda_proto_k1 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+qwen25vl3b_malevis_roda_proto_k2 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+qwen25vl3b_malevis_roda_proto_k4 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+qwen25vl3b_malevis_roda_ps_k2 F1: -0.001943 CI: [np.float64(-0.003128), np.float64(-0.000726)] NPU: -0.003834
+qwen25vl3b_malevis_roda_ps_k4 F1: 0.002041 CI: [np.float64(0.000894), np.float64(0.003114)] NPU: 0.000727
+qwen25vl3b_malevis_roda_residual_k2 F1: -0.001373 CI: [np.float64(-0.002233), np.float64(-0.000503)] NPU: -0.00119
+qwen25vl3b_malevis_roda_residual_k4 F1: -0.001448 CI: [np.float64(-0.002355), np.float64(-0.000572)] NPU: -0.001785
+qwen25vl3b_malevis_roda_rvq_k2 F1: -0.003699 CI: [np.float64(-0.005004), np.float64(-0.002427)] NPU: -0.004826
+qwen25vl3b_malevis_roda_rvq_k4 F1: 0.001184 CI: [np.float64(0.000196), np.float64(0.002219)] NPU: 0.000331
+qwen25vl3b_malimg_roda_pair_k2 F1: -0.001136 CI: [np.float64(-0.002926), np.float64(0.0)] NPU: -0.000609
+qwen25vl3b_malimg_roda_proto_k1 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+qwen25vl3b_malimg_roda_proto_k2 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+qwen25vl3b_malimg_roda_ps_k2 F1: -0.00089 CI: [np.float64(-0.002686), np.float64(0.000451)] NPU: -0.000406
+qwen25vl3b_malimg_roda_residual_k2 F1: 0.0 CI: [np.float64(0.0), np.float64(0.0)] NPU: 0.0
+qwen25vl3b_malimg_roda_rvq_k2 F1: -0.001131 CI: [np.float64(-0.002868), np.float64(0.0)] NPU: -0.000609
+
+===== delta_f1 =====
+Positive: 3
+Negative: 7
+Includes zero: 14
+
+===== NPU =====
+Positive: 0
+Negative: 10
+Includes zero: 14
+
+MULTISEED_SHARED_BOOTSTRAP_PASS

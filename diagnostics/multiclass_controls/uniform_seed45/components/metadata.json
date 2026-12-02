@@ -1,0 +1,7 @@
+{
+  "experiment": "uniform_seed45",
+  "seed": 45,
+  "n_samples": 2000,
+  "n_classes": 5,
+  "synthetic": true
+}

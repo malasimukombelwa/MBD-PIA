@@ -1,0 +1,10 @@
+encoder,dataset,method,auc_1_to_4,clean_accuracy,n
+internvl3_2b,malevis,linear,0.0,0.9230769230769231,104
+internvl3_2b,malevis,mlp,0.0,0.9423076923076923,104
+internvl3_2b,malevis,roda_residual_k4,0.0016025641025641027,0.9134615384615384,104
+internvl3_2b,malimg,linear,0.0,0.9375,96
+internvl3_2b,malimg,mlp,0.0,0.9479166666666666,96
+internvl3_2b,malimg,roda_proto_k1,0.0,0.9375,96
+qwen25vl3b,malimg,linear,0.0,0.9375,96
+qwen25vl3b,malimg,mlp,0.0,0.9270833333333334,96
+qwen25vl3b,malimg,roda_rvq_k2,0.0,0.9270833333333334,96

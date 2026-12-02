@@ -1,0 +1,10 @@
+configuration,0.5,1.0,2.0,3.0,4.0
+internvl3_2b_malevis_linear,0.019230769230769232,0.0,0.0,0.0,0.0
+internvl3_2b_malevis_mlp,0.10576923076923077,0.0,0.0,0.0,0.0
+internvl3_2b_malevis_roda_residual_k4,0.21153846153846154,0.009615384615384616,0.0,0.0,0.0
+internvl3_2b_malimg_linear,0.14583333333333334,0.0,0.0,0.0,0.0
+internvl3_2b_malimg_mlp,0.21875,0.0,0.0,0.0,0.0
+internvl3_2b_malimg_roda_proto_k1,0.2916666666666667,0.0,0.0,0.0,0.0
+qwen25vl3b_malimg_linear,0.08333333333333333,0.0,0.0,0.0,0.0
+qwen25vl3b_malimg_mlp,0.21875,0.0,0.0,0.0,0.0
+qwen25vl3b_malimg_roda_rvq_k2,0.25,0.0,0.0,0.0,0.0

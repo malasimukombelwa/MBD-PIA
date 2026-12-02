@@ -1,0 +1,4 @@
+stage,best_epoch,best_val_macro_f1
+softtriple,19,0.892751216514723
+primary,42,0.8680609208224985
+complementary,24,0.8919656682318136
